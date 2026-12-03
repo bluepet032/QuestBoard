@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:04:44+09:00",
+  "generated_at": "2026-12-04T04:29:04+09:00",
   "items": [
     {
       "id": "116070c367b636e9f880",
@@ -26,7 +26,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -35,7 +35,7 @@
           "source_post_id": "PBLN_000000000124402",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-01T17:30:02+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -86,7 +86,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -95,7 +95,7 @@
           "source_post_id": "PBLN_000000000126213",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-01T17:30:02+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -144,7 +144,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -153,7 +153,7 @@
           "source_post_id": "PBLN_000000000125008",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-01T17:30:02+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -163,7 +163,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -203,7 +203,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -212,7 +212,7 @@
           "source_post_id": "PBLN_000000000124300",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-01T17:30:02+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -236,6 +236,77 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "aiot융합부품성능검증시스템고도화사업수혜기업모집수시공고|충북테크노파크|"
+    },
+    {
+      "id": "2d005c826f9a8c7e7aa4",
+      "title": "Devfest Seoul 2026",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://event-us.kr/gdgseoul/event/140782",
+      "organizer": "GDG Seoul",
+      "summary": "에이전트 시대, 개발자와 빌더가 함께 모이는 하루. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "event",
+      "field_tags": [
+        "AI",
+        "소프트웨어"
+      ],
+      "audience_tags": [
+        "개발자"
+      ],
+      "status": "urgent",
+      "relevance": {
+        "score": 69,
+        "reasons": [
+          "본문·분류 키워드: ai, it, 개발자, 프로그래밍",
+          "공고 유형: event",
+          "IT·게임 전문 출처",
+          "제목의 IT·게임 직접 근거 부족",
+          "본문·분류 키워드: ai"
+        ],
+        "decision": "review"
+      },
+      "first_seen_at": "2026-11-24T12:56:38+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://event-us.kr/gdgseoul/event/140782",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2026-12-04T04:29:04+09:00"
+        }
+      ],
+      "application_url": "https://event-us.kr/gdgseoul/event/140782",
+      "document_url": null,
+      "recruit_start": "2026-11-21",
+      "recruit_end": "2026-12-06",
+      "event_start": "2026-12-06",
+      "event_end": "2026-12-06",
+      "date_kind": "exact",
+      "d_day": 2,
+      "eligibility": "",
+      "benefits": "",
+      "location": "서울 강남구",
+      "mode": "offline",
+      "fee": "paid",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "서울"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-04T04:29:04+09:00",
+      "change_flags": [
+        "title",
+        "recruit_start",
+        "event_start",
+        "event_end",
+        "location",
+        "application_url"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "devfestseoul2026|gdgseoul|2026-12-06"
     },
     {
       "id": "c7f8554e2b4cd9bba01e",
@@ -280,7 +351,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -3,
+      "d_day": -4,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -345,7 +416,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -10,
+      "d_day": -11,
       "eligibility": "",
       "benefits": "o 지원관련 세부사항은 진흥원 누리집(사업공고) 참고",
       "location": "경기",
@@ -405,7 +476,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -16,
+      "d_day": -17,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -468,7 +539,7 @@
       "event_start": "2026-11-13",
       "event_end": "2026-11-13",
       "date_kind": "exact",
-      "d_day": -23,
+      "d_day": -24,
       "eligibility": "",
       "benefits": "",
       "location": "서울 강남구",
@@ -530,7 +601,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -27,
+      "d_day": -28,
       "eligibility": "",
       "benefits": "",
       "location": "전남광주",
@@ -588,7 +659,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -41,
+      "d_day": -42,
       "eligibility": "",
       "benefits": "",
       "location": "충북",
@@ -648,7 +719,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -43,
+      "d_day": -44,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -708,7 +779,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -42,
+      "d_day": -43,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -773,7 +844,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -44,
+      "d_day": -45,
       "eligibility": "",
       "benefits": "- IP개발 및 제작 - 유통/판로 지원 - 실증검증 - 마케팅/해외진출 지원 등",
       "location": "경기",
@@ -836,7 +907,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -48,
+      "d_day": -49,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -894,7 +965,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -49,
+      "d_day": -50,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -935,7 +1006,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-13T08:33:14+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -944,7 +1015,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -954,7 +1025,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 3,
+      "d_day": 2,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -995,7 +1066,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-27T10:41:27+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -1004,7 +1075,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -1014,7 +1085,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1073,7 +1144,7 @@
       "event_start": "2026-12-02",
       "event_end": "2026-12-02",
       "date_kind": "exact",
-      "d_day": -1,
+      "d_day": -2,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1131,7 +1202,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -5,
+      "d_day": -6,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1191,7 +1262,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -27,
+      "d_day": -28,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1251,7 +1322,7 @@
       "event_start": "2026-10-16",
       "event_end": "2026-10-16",
       "date_kind": "exact",
-      "d_day": -49,
+      "d_day": -50,
       "eligibility": "",
       "benefits": "",
       "location": "서울 서초구",
@@ -1311,7 +1382,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -50,
+      "d_day": -51,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1342,7 +1413,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "today",
+      "status": "closed",
       "relevance": {
         "score": 66,
         "reasons": [
@@ -1371,7 +1442,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 0,
+      "d_day": -1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1429,7 +1500,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -15,
+      "d_day": -16,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1491,7 +1562,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -33,
+      "d_day": -34,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1551,7 +1622,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -50,
+      "d_day": -51,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1591,7 +1662,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-26T10:45:30+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "eventus",
@@ -1600,7 +1671,7 @@
           "source_post_id": "141081",
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": "https://event-us.kr/hsoperation/event/141081",
@@ -1610,7 +1681,7 @@
       "event_start": "2026-12-17",
       "event_end": "2026-12-17",
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "",
       "benefits": "",
       "location": "서울 강남구",
@@ -1650,7 +1721,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-17T10:50:57+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -1659,7 +1730,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -1669,7 +1740,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -1,
+      "d_day": -2,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1698,7 +1769,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "today",
+      "status": "closed",
       "relevance": {
         "score": 65,
         "reasons": [
@@ -1709,7 +1780,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-24T12:56:38+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -1718,7 +1789,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -1728,7 +1799,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 0,
+      "d_day": -1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1757,7 +1828,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "today",
+      "status": "closed",
       "relevance": {
         "score": 65,
         "reasons": [
@@ -1768,7 +1839,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-10T10:29:13+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -1777,7 +1848,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -1787,7 +1858,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 0,
+      "d_day": -1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1825,7 +1896,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-10T10:29:13+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -1834,7 +1905,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -1873,7 +1944,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 65,
         "reasons": [
@@ -1884,7 +1955,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-17T10:50:57+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -1893,7 +1964,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -1903,7 +1974,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1919,65 +1990,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "agentops에이전트최적화핸즈온워크샵|microsoft커뮤니티이벤트한국마이크로소프트devrel|2026-12-04"
-    },
-    {
-      "id": "2d005c826f9a8c7e7aa4",
-      "title": "DevFest Seoul 2026",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://event-us.kr/gdgseoul/event/140782",
-      "organizer": "GDG Seoul",
-      "summary": "- 분류: 오프라인(서울 강남구), 유료, 세미나, AI - 주최: GDG Seoul - 접수: 11. 22(일) ~ 12. 06(일) 12:00",
-      "primary_type": "event",
-      "field_tags": [
-        "AI"
-      ],
-      "audience_tags": [],
-      "status": "urgent",
-      "relevance": {
-        "score": 65,
-        "reasons": [
-          "본문·분류 키워드: ai",
-          "공고 유형: event",
-          "IT·게임 전문 출처"
-        ],
-        "decision": "review"
-      },
-      "first_seen_at": "2026-11-24T12:56:38+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://event-us.kr/gdgseoul/event/140782",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-11-22",
-      "recruit_end": "2026-12-06",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 3,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "paid",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "서울"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "devfestseoul2026|gdgseoul|2026-12-06"
     },
     {
       "id": "8d0da8cfc8821e2d9166",
@@ -2002,7 +2014,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-12-03T00:04:44+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -2011,7 +2023,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -2021,7 +2033,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2061,7 +2073,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-17T10:50:57+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -2070,7 +2082,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -2080,7 +2092,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2120,7 +2132,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-10-13T09:35:11+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -2129,7 +2141,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -2139,7 +2151,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 9,
+      "d_day": 8,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2181,7 +2193,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-12-03T00:04:44+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -2190,7 +2202,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -2200,7 +2212,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2259,7 +2271,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -6,
+      "d_day": -7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2318,7 +2330,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -6,
+      "d_day": -7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2377,7 +2389,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -6,
+      "d_day": -7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2441,7 +2453,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -5,
+      "d_day": -6,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2500,7 +2512,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -4,
+      "d_day": -5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2559,7 +2571,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -4,
+      "d_day": -5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2618,7 +2630,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -8,
+      "d_day": -9,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2675,7 +2687,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -13,
+      "d_day": -14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2734,7 +2746,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -13,
+      "d_day": -14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2793,7 +2805,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -12,
+      "d_day": -13,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2852,7 +2864,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -15,
+      "d_day": -16,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2913,7 +2925,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -14,
+      "d_day": -15,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2972,7 +2984,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -20,
+      "d_day": -21,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3031,7 +3043,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -17,
+      "d_day": -18,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3090,7 +3102,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -27,
+      "d_day": -28,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3149,7 +3161,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -26,
+      "d_day": -27,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3208,7 +3220,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -35,
+      "d_day": -36,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3267,7 +3279,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -34,
+      "d_day": -35,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3326,7 +3338,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -34,
+      "d_day": -35,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3385,7 +3397,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -33,
+      "d_day": -34,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3455,7 +3467,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -41,
+      "d_day": -42,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3516,7 +3528,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -38,
+      "d_day": -39,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3575,7 +3587,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -38,
+      "d_day": -39,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3634,7 +3646,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -38,
+      "d_day": -39,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3691,7 +3703,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -50,
+      "d_day": -51,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3750,7 +3762,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -48,
+      "d_day": -49,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3791,7 +3803,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3800,7 +3812,7 @@
           "source_post_id": "EVEN_000000000069929",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-01T17:30:02+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -3810,7 +3822,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3868,7 +3880,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -2,
+      "d_day": -3,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3897,7 +3909,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "today",
+      "status": "closed",
       "relevance": {
         "score": 58,
         "reasons": [
@@ -3926,7 +3938,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 0,
+      "d_day": -1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3986,7 +3998,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -21,
+      "d_day": -22,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4044,7 +4056,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -27,
+      "d_day": -28,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4102,7 +4114,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -33,
+      "d_day": -34,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4160,7 +4172,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -35,
+      "d_day": -36,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4218,7 +4230,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -51,
+      "d_day": -52,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4261,7 +4273,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-24T12:56:38+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4270,7 +4282,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -4280,7 +4292,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4339,7 +4351,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -36,
+      "d_day": -37,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4400,7 +4412,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -38,
+      "d_day": -39,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4439,7 +4451,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-12-03T00:04:44+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4448,7 +4460,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -4458,7 +4470,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4497,7 +4509,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-17T10:50:57+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4506,7 +4518,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -4555,7 +4567,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4564,7 +4576,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -4574,7 +4586,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4613,7 +4625,7 @@
         "decision": "review"
       },
       "first_seen_at": "2026-11-24T12:56:38+09:00",
-      "last_seen_at": "2026-12-03T00:04:44+09:00",
+      "last_seen_at": "2026-12-04T04:29:04+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4622,7 +4634,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-03T00:04:44+09:00"
+          "fetched_at": "2026-12-04T04:29:04+09:00"
         }
       ],
       "application_url": null,
@@ -4690,7 +4702,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -10,
+      "d_day": -11,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4748,7 +4760,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -7,
+      "d_day": -8,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4806,7 +4818,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -13,
+      "d_day": -14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4864,7 +4876,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -13,
+      "d_day": -14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4922,7 +4934,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -17,
+      "d_day": -18,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4980,7 +4992,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -22,
+      "d_day": -23,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5038,7 +5050,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -29,
+      "d_day": -30,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5100,7 +5112,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -64,
+      "d_day": -65,
       "eligibility": "",
       "benefits": "상금 4,200만 원",
       "location": "",
@@ -5163,7 +5175,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -35,
+      "d_day": -36,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5221,7 +5233,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -38,
+      "d_day": -39,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5277,7 +5289,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -42,
+      "d_day": -43,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5335,7 +5347,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -49,
+      "d_day": -50,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5395,7 +5407,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -47,
+      "d_day": -48,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5453,7 +5465,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -46,
+      "d_day": -47,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5516,7 +5528,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -2,
+      "d_day": -3,
       "eligibility": "",
       "benefits": "ㅇ 사무공간 지원 - 개방형 지정석 사무공간 24시간 개방 - 부대시설 이용(회의실, 탕비실, 휘트니스센터, 정보자료실 등) 지원 - 사물함, 우편함 제공 ㅇ 프로그램 지원 - 콘",
       "location": "경기",
@@ -5579,7 +5591,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": -13,
+      "d_day": -14,
       "eligibility": "",
       "benefits": "□ 지원내용 ○ 비상주 사업자등록 주소지 사용 허가 1) 사업자등록 시 사업장 소재(주소지) 사용 ※ 경기도 부천시 부천로 198번길 18 춘의테크노파크 2차 202동 10층 서부",
       "location": "경기",
