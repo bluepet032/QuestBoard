@@ -1,597 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:29:10+09:00",
+  "generated_at": "2026-12-17T08:59:03+09:00",
   "items": [
-    {
-      "id": "535a2d750cff49e087a3",
-      "title": "2026 안성 아트굿즈 공모전",
-      "source_name": "링커리어",
-      "source_url": "https://linkareer.com/activity/370231",
-      "organizer": "안성시",
-      "summary": "링커리어 공개 공모전 목록. 대상 제한 없음. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "디자인"
-      ],
-      "audience_tags": [
-        "누구나"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 12,
-        "reasons": [
-          "공고 유형: contest",
-          "분야 탭: 디자인·영상 (디자인)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-10T16:35:09+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/370231",
-          "source_post_id": "370231",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-12-07",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "대상 제한 없음",
-      "benefits": "상금 6500만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "design_media",
-      "regions": [],
-      "prize_manwon": 6500,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2026안성아트굿즈공모전|안성시|2026-12-16"
-    },
-    {
-      "id": "b012b1a50d0c1e7afbfc",
-      "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
-      "source_name": "링커리어",
-      "source_url": "https://linkareer.com/activity/369280",
-      "organizer": "수원시청소년청년재단",
-      "summary": "링커리어 공개 공모전 목록. 대상 제한 없음. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "문학"
-      ],
-      "audience_tags": [
-        "청년",
-        "누구나"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 12,
-        "reasons": [
-          "공고 유형: contest",
-          "분야 탭: 문학·예술 (문학)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-05T09:54:01+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/369280",
-          "source_post_id": "369280",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-12-04",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "대상 제한 없음",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "literature_arts",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2026청년상담수기공모올해의마음어워즈|수원시청소년청년재단|2026-12-16"
-    },
-    {
-      "id": "0fb7509ff5d895d3fbbe",
-      "title": "AXYZ 얼라이언스 서밋 2026",
-      "source_name": "이벤터스",
-      "source_url": "https://event-us.kr/axyz/event/140933",
-      "organizer": "AXYZ",
-      "summary": "AX 도입 사례·패널 토크·1:1 AX 진단까지 한자리에. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "event",
-      "field_tags": [
-        "경영·지원"
-      ],
-      "audience_tags": [],
-      "status": "today",
-      "relevance": {
-        "score": 68,
-        "reasons": [
-          "본문·분류 키워드: ai, ax",
-          "공고 유형: event",
-          "IT·게임 전문 출처",
-          "분야 탭: 창업·비즈니스 (경영·지원)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-09T12:40:42+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "eventus",
-          "source_name": "이벤터스",
-          "source_url": "https://event-us.kr/axyz/event/140933",
-          "source_post_id": "140933",
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": "https://event-us.kr/axyz/event/140933",
-      "document_url": null,
-      "recruit_start": "2026-11-23",
-      "recruit_end": "2026-12-16",
-      "event_start": "2026-12-16",
-      "event_end": "2026-12-16",
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "",
-      "benefits": "",
-      "location": "서울 강남구",
-      "mode": "offline",
-      "fee": "paid",
-      "is_adjacent": false,
-      "domain": "business",
-      "regions": [
-        "서울"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "axyz얼라이언스서밋2026|axyz|2026-12-16"
-    },
-    {
-      "id": "6ac01cc16f475a034100",
-      "title": "[경남] 김해시 2027년 청년창업농 맞춤형 지원사업 공모계획 공고",
-      "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128172",
-      "organizer": "기초자치단체",
-      "summary": "기업마당 공개 지원사업 · 창업 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "support",
-      "field_tags": [
-        "창업"
-      ],
-      "audience_tags": [
-        "청년"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 70,
-        "reasons": [
-          "제목 핵심 키워드: 창업",
-          "본문·분류 키워드: 창업",
-          "공고 유형: support"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-11-28T10:25:53+09:00",
-      "last_seen_at": "2026-12-11T18:10:08+09:00",
-      "sources": [
-        {
-          "source_id": "bizinfo",
-          "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128172",
-          "source_post_id": "PBLN_000000000128172",
-          "kind": "government",
-          "priority": 80,
-          "fetched_at": "2026-12-11T18:10:08+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-11-25",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "경남"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "경남김해시2027년청년창업농맞춤형지원사업공모계획공고|기초자치단체|2026-12-16"
-    },
-    {
-      "id": "d347755b37ddf1760b79",
-      "title": "[오뚜기] 2027 컵라면 바닥 응원문구 공모전",
-      "source_name": "링커리어",
-      "source_url": "https://linkareer.com/activity/370691",
-      "organizer": "오뚜기",
-      "summary": "링커리어 공개 공모전 목록. 대상 제한 없음. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "마케팅"
-      ],
-      "audience_tags": [
-        "누구나"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 12,
-        "reasons": [
-          "공고 유형: contest",
-          "분야 탭: 기획·아이디어 (마케팅)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-11T18:10:08+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/370691",
-          "source_post_id": "370691",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-12-10",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "대상 제한 없음",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "planning_ideas",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "오뚜기2027컵라면바닥응원문구공모전|오뚜기|2026-12-16"
-    },
-    {
-      "id": "67027e9a2b7682274c0f",
-      "title": "[한국산림복지진흥원] 2026년 대국민 ESG 아이디어 공모전",
-      "source_name": "링커리어",
-      "source_url": "https://linkareer.com/activity/370768",
-      "organizer": "한국산림복지진흥원",
-      "summary": "링커리어 공개 공모전 목록. 대상 제한 없음. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "아이디어",
-        "정책·사회"
-      ],
-      "audience_tags": [
-        "누구나"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 12,
-        "reasons": [
-          "공고 유형: contest",
-          "분야 탭: 기획·아이디어 (아이디어, 정책·사회)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-11T18:10:08+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/370768",
-          "source_post_id": "370768",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-12-07",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "대상 제한 없음",
-      "benefits": "상금 120만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "planning_ideas",
-      "regions": [],
-      "prize_manwon": 120,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "한국산림복지진흥원2026년대국민esg아이디어공모전|한국산림복지진흥원|2026-12-16"
-    },
-    {
-      "id": "e88b3829e8f4509d622e",
-      "title": "가면의 유희 43번째 정기 연극 <포인트 니모>",
-      "source_name": "이벤터스",
-      "source_url": "https://event-us.kr/personadgu/event/141106",
-      "organizer": "가면의 유희",
-      "summary": "동국대학교 미디어커뮤니케이션학과 연극 소모임 가면의 유희 43회 정기 연극. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "other",
-      "field_tags": [
-        "음악·공연"
-      ],
-      "audience_tags": [],
-      "status": "today",
-      "relevance": {
-        "score": 35,
-        "reasons": [
-          "IT·게임 전문 출처",
-          "분야 탭: 문학·예술 (음악·공연)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-10T16:35:09+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "eventus",
-          "source_name": "이벤터스",
-          "source_url": "https://event-us.kr/personadgu/event/141106",
-          "source_post_id": "141106",
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": "https://event-us.kr/personadgu/event/141106",
-      "document_url": null,
-      "recruit_start": "2026-12-04",
-      "recruit_end": "2026-12-16",
-      "event_start": "2026-12-18",
-      "event_end": "2026-12-20",
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "",
-      "benefits": "",
-      "location": "서울 중구",
-      "mode": "offline",
-      "fee": "paid",
-      "is_adjacent": false,
-      "domain": "literature_arts",
-      "regions": [
-        "서울"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "가면의유희43번째정기연극포인트니모|가면의유희|2026-12-16"
-    },
-    {
-      "id": "24a6a654e6f1df0ae755",
-      "title": "제1회 AI 영상 공모전 (AI가 상상하는 중국)",
-      "source_name": "링커리어",
-      "source_url": "https://linkareer.com/activity/366665",
-      "organizer": "공자아카데미㈜ / 서울공자아카데미",
-      "summary": "링커리어 공개 공모전 목록. 대상 제한 없음. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "AI"
-      ],
-      "audience_tags": [
-        "누구나"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 70,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai",
-          "공고 유형: contest"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-11-25T11:21:25+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/366665",
-          "source_post_id": "366665",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-11-25",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "대상 제한 없음",
-      "benefits": "상금 110만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": 110,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "제1회ai영상공모전ai가상상하는중국|공자아카데미서울공자아카데미|2026-12-16"
-    },
-    {
-      "id": "424341064459b502c063",
-      "title": "커머스 브랜드를 위한 마케팅 고민 상담소",
-      "source_name": "이벤터스",
-      "source_url": "https://event-us.kr/elifunt/event/140662",
-      "organizer": "(주)엘리펀트컴퍼니",
-      "summary": "오가닉 마케팅 전문가 엘리펀트 팀과의 1:1 상담을 신청해 보세요! 지금 갖고 계신 매출 고민과 마케팅 고민을 해결해드려요 🌟",
-      "primary_type": "other",
-      "field_tags": [
-        "마케팅"
-      ],
-      "audience_tags": [],
-      "status": "today",
-      "relevance": {
-        "score": 35,
-        "reasons": [
-          "IT·게임 전문 출처",
-          "분야 탭: 기획·아이디어 (마케팅)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-06T08:59:36+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "eventus",
-          "source_name": "이벤터스",
-          "source_url": "https://event-us.kr/elifunt/event/140662",
-          "source_post_id": "140662",
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": "https://event-us.kr/elifunt/event/140662",
-      "document_url": null,
-      "recruit_start": "2026-11-23",
-      "recruit_end": "2026-12-16",
-      "event_start": "2026-12-14",
-      "event_end": "2026-12-16",
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "",
-      "benefits": "",
-      "location": "서울 강남구",
-      "mode": "hybrid",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "planning_ideas",
-      "regions": [
-        "서울"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-15T22:51:49+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "커머스브랜드를위한마케팅고민상담소|주엘리펀트컴퍼니|2026-12-16"
-    },
-    {
-      "id": "3685ff0e7a3bb00a8dfc",
-      "title": "화순군립최상준미술관 2027년 전시 작가 선정 공모",
-      "source_name": "링커리어",
-      "source_url": "https://linkareer.com/activity/369281",
-      "organizer": "화순군립최상준미술관",
-      "summary": "링커리어 공개 공모전 목록. 직장인/일반인. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "미술"
-      ],
-      "audience_tags": [
-        "일반인"
-      ],
-      "status": "today",
-      "relevance": {
-        "score": 12,
-        "reasons": [
-          "공고 유형: contest",
-          "분야 탭: 디자인·영상 (미술)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-05T09:54:01+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/369281",
-          "source_post_id": "369281",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": "2026-12-04",
-      "recruit_end": "2026-12-16",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 0,
-      "eligibility": "직장인/일반인",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "design_media",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "화순군립최상준미술관2027년전시작가선정공모|화순군립최상준미술관|2026-12-16"
-    },
     {
       "id": "b0e24d99efeb05e2d309",
       "title": "2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)",
@@ -607,7 +17,7 @@
       "audience_tags": [
         "청년"
       ],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 78,
         "reasons": [
@@ -637,7 +47,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -667,7 +77,7 @@
         "대학생",
         "일반인"
       ],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -696,7 +106,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -725,7 +135,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -754,7 +164,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 200만원",
       "location": "",
@@ -781,7 +191,7 @@
         "경영·지원"
       ],
       "audience_tags": [],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 47,
         "reasons": [
@@ -792,7 +202,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-30T09:05:28+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "eventus",
@@ -801,7 +211,7 @@
           "source_post_id": "140272",
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": "https://event-us.kr/bschr/event/140272",
@@ -811,7 +221,7 @@
       "event_start": "2026-12-17",
       "event_end": "2026-12-17",
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -838,7 +248,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "upcoming",
+      "status": "today",
       "relevance": {
         "score": 78,
         "reasons": [
@@ -868,7 +278,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -897,7 +307,7 @@
         "데이터"
       ],
       "audience_tags": [],
-      "status": "upcoming",
+      "status": "today",
       "relevance": {
         "score": 70,
         "reasons": [
@@ -927,7 +337,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -958,7 +368,7 @@
       "audience_tags": [
         "창업자·기업"
       ],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 58,
         "reasons": [
@@ -988,7 +398,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1017,7 +427,7 @@
         "AI"
       ],
       "audience_tags": [],
-      "status": "upcoming",
+      "status": "today",
       "relevance": {
         "score": 78,
         "reasons": [
@@ -1047,7 +457,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1078,7 +488,7 @@
       "audience_tags": [
         "대학생"
       ],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 85,
         "reasons": [
@@ -1109,7 +519,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "대학생",
       "benefits": "상금 100만원",
       "location": "",
@@ -1138,7 +548,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "urgent",
+      "status": "today",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -1167,7 +577,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 1,
+      "d_day": 0,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -1226,7 +636,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대학생",
       "benefits": "상금 220만원",
       "location": "",
@@ -1284,7 +694,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -1343,7 +753,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 750만원",
       "location": "",
@@ -1402,7 +812,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -1459,7 +869,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1518,7 +928,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1575,7 +985,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1632,7 +1042,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1693,7 +1103,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1752,7 +1162,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1815,7 +1225,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -1875,7 +1285,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 200만원",
       "location": "",
@@ -1932,7 +1342,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -1991,7 +1401,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2052,7 +1462,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2112,7 +1522,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -2173,7 +1583,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -2231,7 +1641,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 105만원",
       "location": "",
@@ -2271,7 +1681,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-16T17:29:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "eventus",
@@ -2280,7 +1690,7 @@
           "source_post_id": "141394",
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": "https://event-us.kr/leviosaai/event/141394",
@@ -2290,7 +1700,7 @@
       "event_start": "2026-12-19",
       "event_end": "2026-12-19",
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "",
       "benefits": "",
       "location": "서울 마포구",
@@ -2350,7 +1760,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 880만원",
       "location": "",
@@ -2408,7 +1818,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 510만원",
       "location": "",
@@ -2466,7 +1876,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 450만원",
       "location": "",
@@ -2524,7 +1934,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -2585,7 +1995,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 2,
+      "d_day": 1,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -2643,7 +2053,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 3,
+      "d_day": 2,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -2681,7 +2091,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-16T17:29:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "eventus",
@@ -2690,7 +2100,7 @@
           "source_post_id": "139046",
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": "https://event-us.kr/jiwoo119/event/139046",
@@ -2700,7 +2110,7 @@
       "event_start": "2026-12-20",
       "event_end": "2026-12-20",
       "date_kind": "exact",
-      "d_day": 3,
+      "d_day": 2,
       "eligibility": "",
       "benefits": "",
       "location": "서울 성동구",
@@ -2741,7 +2151,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-08T15:04:51+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -2750,7 +2160,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -2760,7 +2170,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 3,
+      "d_day": 2,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -2820,7 +2230,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 3,
+      "d_day": 2,
       "eligibility": "청소년",
       "benefits": "상금 265만원",
       "location": "",
@@ -2834,82 +2244,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "청소년60초영상챌린지|민주평화통일자문회의오렌지샌디에고협의회|2026-12-19"
-    },
-    {
-      "id": "d23a29b70c95181305fc",
-      "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
-      "organizer": "saaskr",
-      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "other",
-      "field_tags": [
-        "AI",
-        "게임",
-        "디지털 콘텐츠",
-        "소프트웨어",
-        "웹·앱"
-      ],
-      "audience_tags": [
-        "누구나"
-      ],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai, 게임, 웹",
-          "본문·분류 키워드: ai, 게임, 소프트웨어, 웹",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
-          "본문·분류 키워드: ai, 게임, 웹, 캐릭터",
-          "공고 유형: contest"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-10-22T06:37:28+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/358536",
-          "source_post_id": "358536",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
-          "source_post_id": "112277",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-20",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 4,
-      "eligibility": "대상 제한 없음",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2026saaskr게임어워드ai로만든웹게임연말시상|saaskr|2026-12-20"
     },
     {
       "id": "4a55cae8d90eee85a987",
@@ -2932,7 +2266,7 @@
         "일반인",
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 100,
         "reasons": [
@@ -2943,7 +2277,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-13T08:33:14+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "thinkcontest",
@@ -2952,7 +2286,7 @@
           "source_post_id": "112862",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -2962,7 +2296,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
       "benefits": "상금 없음(확인서·배너·블로그 소개)",
       "location": "",
@@ -2993,7 +2327,7 @@
         "청년",
         "일반인"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 70,
         "reasons": [
@@ -3023,7 +2357,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -3054,7 +2388,7 @@
         "청년",
         "일반인"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 70,
         "reasons": [
@@ -3084,7 +2418,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -3113,7 +2447,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -3142,7 +2476,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -3172,7 +2506,7 @@
       "audience_tags": [
         "대학생"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -3201,7 +2535,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -3217,97 +2551,6 @@
       "dedupe_key": "2027아티스타트참여작가모집|ktg상상마당부산|2026-12-20"
     },
     {
-      "id": "ad9d3ef9db671363e3cb",
-      "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
-      "source_name": "씽굿",
-      "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113556",
-      "organizer": "베이글코드",
-      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "AI",
-        "게임",
-        "데이터",
-        "디지털 콘텐츠",
-        "소프트웨어",
-        "웹·앱",
-        "창업"
-      ],
-      "audience_tags": [
-        "대학생",
-        "일반인"
-      ],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai, 게임",
-          "본문·분류 키워드: ai, 게임, 소프트웨어",
-          "공고 유형: hackathon",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
-          "본문·분류 키워드: ai, 게임, 데이터, 모바일",
-          "본문·분류 키워드: ai, 게임, 캐릭터",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-10T16:35:09+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/370690",
-          "source_post_id": "370690",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "thinkcontest",
-          "source_name": "씽굿",
-          "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113556",
-          "source_post_id": "113556",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=21&gbn=view&gp=1&ix=112810",
-          "source_post_id": "112810",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-20",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 4,
-      "eligibility": "대학생, 대학원생, 기타",
-      "benefits": "상금 500만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-12T18:28:01+09:00",
-      "change_flags": [
-        "title",
-        "recruit_start"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "bageljamcampus서울대학교ai게임잼|베이글코드|2026-12-20"
-    },
-    {
       "id": "f645c818c073bc9e26f1",
       "title": "[YBM] 수능 영어 부스터 AI영상 공모전",
       "source_name": "링커리어",
@@ -3321,7 +2564,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 70,
         "reasons": [
@@ -3351,7 +2594,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -3381,7 +2624,7 @@
         "청소년",
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 69,
         "reasons": [
@@ -3413,7 +2656,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -3443,7 +2686,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 78,
         "reasons": [
@@ -3473,7 +2716,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1700만원",
       "location": "",
@@ -3502,7 +2745,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 70,
         "reasons": [
@@ -3532,7 +2775,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 600만원",
       "location": "",
@@ -3548,68 +2791,6 @@
       "dedupe_key": "월드ai사운드마스터즈협회제1회제주어ai음악경진대회|월드ai사운드마스터즈협회|2026-12-20"
     },
     {
-      "id": "4b528da9d65c514b363a",
-      "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112815",
-      "organizer": "한국원자력협력재단",
-      "summary": "위비티 등록 분야: 웹/모바일/IT. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "education",
-      "field_tags": [
-        "AI",
-        "소프트웨어",
-        "웹·앱"
-      ],
-      "audience_tags": [],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai, it, 모바일, 웹",
-          "공고 유형: education",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-10T16:35:09+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112815",
-          "source_post_id": "112815",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-20",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 4,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-11T18:10:08+09:00",
-      "change_flags": [
-        "title"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "한국원자력협력재단2027원자력ai부트캠프참가자모집|한국원자력협력재단|2026-12-20"
-    },
-    {
       "id": "11ffa26a127ecbb70cb5",
       "title": "더마드라이 AI디어 영상 광고 공모전",
       "source_name": "링커리어",
@@ -3623,7 +2804,7 @@
       "audience_tags": [
         "대학생"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 70,
         "reasons": [
@@ -3662,7 +2843,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대학생",
       "benefits": "상금 500만원",
       "location": "",
@@ -3690,7 +2871,7 @@
         "창업"
       ],
       "audience_tags": [],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 100,
         "reasons": [
@@ -3702,7 +2883,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-03T00:04:44+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -3711,7 +2892,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -3721,7 +2902,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -3750,7 +2931,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -3779,7 +2960,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 250만원",
       "location": "",
@@ -3793,80 +2974,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "세종사이버대학교상담심리학부공모전제6회내마음의식스센스진짜내마음을찾아라|세종사이버대학교|2026-12-20"
-    },
-    {
-      "id": "dd8af4fe528af8df2ef6",
-      "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
-      "organizer": "세종사이버대학교",
-      "summary": "위비티 등록 분야: 웹/모바일/IT. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "AI",
-        "소프트웨어",
-        "웹·앱"
-      ],
-      "audience_tags": [
-        "누구나"
-      ],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai, it, 모바일, 웹",
-          "공고 유형: contest",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
-          "본문·분류 키워드: ai"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-11-11T08:15:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/363343",
-          "source_post_id": "363343",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
-          "source_post_id": "112285",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-20",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 4,
-      "eligibility": "대상 제한 없음",
-      "benefits": "상금 1500만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "세종사이버대학교전국민ai공모전ai불씨|세종사이버대학교|2026-12-20"
     },
     {
       "id": "773d9f74f921991eaa25",
@@ -3883,7 +2990,7 @@
         "대학생",
         "일반인"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -3912,7 +3019,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -3943,7 +3050,7 @@
         "청소년",
         "일반인"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -3972,7 +3079,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 5000만원",
       "location": "",
@@ -4001,7 +3108,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 33,
         "reasons": [
@@ -4031,7 +3138,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 60만원",
       "location": "",
@@ -4060,7 +3167,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -4089,7 +3196,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -4118,7 +3225,7 @@
       "audience_tags": [
         "누구나"
       ],
-      "status": "open",
+      "status": "urgent",
       "relevance": {
         "score": 12,
         "reasons": [
@@ -4147,7 +3254,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 4,
+      "d_day": 3,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -4186,7 +3293,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-28T07:08:58+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4195,7 +3302,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -4205,7 +3312,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4255,7 +3362,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-05T09:54:01+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -4292,7 +3399,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
       "benefits": "상금 TBD",
       "location": "",
@@ -4309,6 +3416,82 @@
       ],
       "is_manual_reviewed": false,
       "dedupe_key": "2026langchainpersonalagenthackathon|langchainkraifactory|2026-12-21"
+    },
+    {
+      "id": "d23a29b70c95181305fc",
+      "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
+      "organizer": "saaskr",
+      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "other",
+      "field_tags": [
+        "AI",
+        "게임",
+        "디지털 콘텐츠",
+        "소프트웨어",
+        "웹·앱"
+      ],
+      "audience_tags": [
+        "누구나"
+      ],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai, 게임, 웹",
+          "본문·분류 키워드: ai, 게임, 소프트웨어, 웹",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
+          "본문·분류 키워드: ai, 게임, 웹, 캐릭터",
+          "공고 유형: contest"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-10-22T06:37:28+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "linkareer",
+          "source_name": "링커리어",
+          "source_url": "https://linkareer.com/activity/358536",
+          "source_post_id": "358536",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
+          "source_post_id": "112277",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2026-12-21",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 4,
+      "eligibility": "대상 제한 없음",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "2026saaskr게임어워드ai로만든웹게임연말시상|saaskr|2026-12-21"
     },
     {
       "id": "ba1247a030db6f4c0a98",
@@ -4354,7 +3537,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4368,6 +3551,96 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "2026년문화기술활용콘텐츠개발실증지원사업글로벌협력사업공고아시아문화기술실증센터운영기반구축|광주정보문화산업진흥원|2026-12-21"
+    },
+    {
+      "id": "ad9d3ef9db671363e3cb",
+      "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
+      "source_name": "씽굿",
+      "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113556",
+      "organizer": "베이글코드",
+      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "AI",
+        "게임",
+        "데이터",
+        "디지털 콘텐츠",
+        "소프트웨어",
+        "웹·앱",
+        "창업"
+      ],
+      "audience_tags": [
+        "대학생",
+        "일반인"
+      ],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai, 게임",
+          "본문·분류 키워드: ai, 게임, 소프트웨어",
+          "공고 유형: hackathon",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
+          "본문·분류 키워드: ai, 게임, 데이터, 모바일",
+          "본문·분류 키워드: ai, 게임, 캐릭터",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-10T16:35:09+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "linkareer",
+          "source_name": "링커리어",
+          "source_url": "https://linkareer.com/activity/370690",
+          "source_post_id": "370690",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "thinkcontest",
+          "source_name": "씽굿",
+          "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113556",
+          "source_post_id": "113556",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=21&gbn=view&gp=1&ix=112810",
+          "source_post_id": "112810",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2026-12-21",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 4,
+      "eligibility": "대학생, 대학원생, 기타",
+      "benefits": "상금 500만원",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "bageljamcampus서울대학교ai게임잼|베이글코드|2026-12-21"
     },
     {
       "id": "6ac0950a4314aad82ffb",
@@ -4413,7 +3686,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2600만원",
       "location": "",
@@ -4472,7 +3745,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4488,6 +3761,68 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "인천인천스타트업파크부스트스타트업mwc2027참가기업모집공고|인천테크노파크|2026-12-21"
+    },
+    {
+      "id": "4b528da9d65c514b363a",
+      "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112815",
+      "organizer": "한국원자력협력재단",
+      "summary": "위비티 등록 분야: 웹/모바일/IT. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "education",
+      "field_tags": [
+        "AI",
+        "소프트웨어",
+        "웹·앱"
+      ],
+      "audience_tags": [],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai, it, 모바일, 웹",
+          "공고 유형: education",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-10T16:35:09+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112815",
+          "source_post_id": "112815",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-17T08:59:03+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2026-12-21",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 4,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "한국원자력협력재단2027원자력ai부트캠프참가자모집|한국원자력협력재단|2026-12-21"
     },
     {
       "id": "33de1d0316157a228710",
@@ -4533,7 +3868,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -4591,7 +3926,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -4631,7 +3966,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-12T18:28:01+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "eventus",
@@ -4640,7 +3975,7 @@
           "source_post_id": "141863",
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": "https://event-us.kr/heartcount/event/141863",
@@ -4650,7 +3985,7 @@
       "event_start": "2026-12-22",
       "event_end": "2026-12-22",
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "",
       "benefits": "",
       "location": "서울 종로구",
@@ -4666,6 +4001,80 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "반복되는데이터분석을ai에맡기는법decisionlayer실습워크숍|하트카운트|2026-12-21"
+    },
+    {
+      "id": "dd8af4fe528af8df2ef6",
+      "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
+      "organizer": "세종사이버대학교",
+      "summary": "위비티 등록 분야: 웹/모바일/IT. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "contest",
+      "field_tags": [
+        "AI",
+        "소프트웨어",
+        "웹·앱"
+      ],
+      "audience_tags": [
+        "누구나"
+      ],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai, it, 모바일, 웹",
+          "공고 유형: contest",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
+          "본문·분류 키워드: ai"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-11-11T08:15:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "linkareer",
+          "source_name": "링커리어",
+          "source_url": "https://linkareer.com/activity/363343",
+          "source_post_id": "363343",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=soon&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
+          "source_post_id": "112285",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2026-12-21",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 4,
+      "eligibility": "대상 제한 없음",
+      "benefits": "상금 1500만원",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "세종사이버대학교전국민ai공모전ai불씨|세종사이버대학교|2026-12-21"
     },
     {
       "id": "ab7de636ab4e245d5fbb",
@@ -4710,7 +4119,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 5,
+      "d_day": 4,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 20만원",
       "location": "",
@@ -4766,7 +4175,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4824,7 +4233,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -4883,7 +4292,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -4944,7 +4353,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5005,7 +4414,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5066,7 +4475,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5127,7 +4536,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5188,7 +4597,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5249,7 +4658,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5310,7 +4719,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5371,7 +4780,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5432,7 +4841,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5492,7 +4901,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -5551,7 +4960,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -5612,7 +5021,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 350만원",
       "location": "",
@@ -5672,7 +5081,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -5732,7 +5141,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 6,
+      "d_day": 5,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 520만원",
       "location": "",
@@ -5791,7 +5200,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 190만원",
       "location": "",
@@ -5829,7 +5238,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-04T04:29:04+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -5857,7 +5266,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5918,7 +5327,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -5958,7 +5367,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-05T09:54:01+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -5967,7 +5376,7 @@
           "source_post_id": "179953",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -5977,7 +5386,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -6038,7 +5447,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 210만원",
       "location": "",
@@ -6099,7 +5508,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -6157,7 +5566,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -6215,7 +5624,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -6274,7 +5683,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "청소년",
       "benefits": "상금 100만원",
       "location": "",
@@ -6335,7 +5744,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 7,
+      "d_day": 6,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -6394,7 +5803,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 6000만원",
       "location": "",
@@ -6450,7 +5859,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -6509,7 +5918,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -6567,7 +5976,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "대학생",
       "benefits": "상금 700만원",
       "location": "",
@@ -6624,7 +6033,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -6665,7 +6074,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-20T09:34:58+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "linkareer",
@@ -6693,7 +6102,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 8,
+      "d_day": 7,
       "eligibility": "대학생, 대학원생, 기타",
       "benefits": "상금 50만원",
       "location": "",
@@ -6753,7 +6162,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 9,
+      "d_day": 8,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -6812,7 +6221,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 9,
+      "d_day": 8,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -6872,7 +6281,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 9,
+      "d_day": 8,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -6930,7 +6339,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 9,
+      "d_day": 8,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 30000만원",
       "location": "",
@@ -6997,7 +6406,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 9,
+      "d_day": 8,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 425만원",
       "location": "",
@@ -7055,7 +6464,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 10,
+      "d_day": 9,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -7113,7 +6522,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 10,
+      "d_day": 9,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 10만원",
       "location": "",
@@ -7172,7 +6581,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -7230,7 +6639,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -7269,7 +6678,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-03T00:04:44+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -7278,7 +6687,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -7288,7 +6697,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -7348,7 +6757,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -7406,7 +6815,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대학생",
       "benefits": "상금 600만원",
       "location": "",
@@ -7464,7 +6873,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -7522,7 +6931,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대학생",
       "benefits": "상금 350만원",
       "location": "",
@@ -7583,7 +6992,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 11,
+      "d_day": 10,
       "eligibility": "대학생",
       "benefits": "상금 800만원",
       "location": "",
@@ -7643,7 +7052,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -7701,7 +7110,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 250만원",
       "location": "",
@@ -7739,7 +7148,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-26T10:45:30+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -7748,7 +7157,7 @@
           "source_post_id": "179887",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -7758,7 +7167,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -7820,7 +7229,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -7881,7 +7290,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -7939,7 +7348,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 150만원",
       "location": "",
@@ -7956,7 +7365,7 @@
     },
     {
       "id": "1f736dcc2635faf0674a",
-      "title": "<2027 국립극장 전통연희공연예술 (마당놀이) 지역 순회공연> 2차 공모 신청 안내 new",
+      "title": "<2027 국립극장 전통연희공연예술 (마당놀이) 지역 순회공연> 2차 공모 신청 안내",
       "source_name": "모모365",
       "source_url": "https://www.momo365.net/Support?cd=support&ViewType=detail&seq=181261",
       "organizer": "국립극장",
@@ -7977,7 +7386,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-16T17:29:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "momo365",
@@ -7986,7 +7395,7 @@
           "source_post_id": "181261",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -7996,7 +7405,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "",
       "benefits": "",
       "location": "전국",
@@ -8008,10 +7417,12 @@
         "전국"
       ],
       "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "title"
+      ],
       "is_manual_reviewed": false,
-      "dedupe_key": "2027국립극장전통연희공연예술마당놀이지역순회공연2차공모신청안내new|국립극장|2026-12-28"
+      "dedupe_key": "2027국립극장전통연희공연예술마당놀이지역순회공연2차공모신청안내|국립극장|2026-12-28"
     },
     {
       "id": "edc82518d220f4c9f615",
@@ -8059,7 +7470,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -8117,7 +7528,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 170만원",
       "location": "",
@@ -8176,7 +7587,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -8234,7 +7645,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 12,
+      "d_day": 11,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 385만원",
       "location": "",
@@ -8271,7 +7682,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "momo365",
@@ -8280,7 +7691,7 @@
           "source_post_id": "181165",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -8290,7 +7701,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "",
       "benefits": "",
       "location": "전국",
@@ -8351,7 +7762,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -8409,7 +7820,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 260만원",
       "location": "",
@@ -8449,7 +7860,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-16T17:29:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -8458,7 +7869,7 @@
           "source_post_id": "180000",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -8468,7 +7879,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -8532,7 +7943,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -8572,7 +7983,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -8581,7 +7992,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -8591,7 +8002,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -8651,7 +8062,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -8712,7 +8123,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 250만원",
       "location": "",
@@ -8773,7 +8184,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 13,
+      "d_day": 12,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -8787,71 +8198,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "한국벤처투자스타트업에날개를대국민ai영상공모전|한국벤처투자|2026-12-29"
-    },
-    {
-      "id": "2a211f66a13b5ba4608e",
-      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전 SPECIAL",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
-      "organizer": "한국벤처투자",
-      "summary": "위비티 등록 분야: 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
-      "primary_type": "contest",
-      "field_tags": [
-        "AI",
-        "소프트웨어",
-        "웹·앱",
-        "창업"
-      ],
-      "audience_tags": [
-        "창업자·기업"
-      ],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai, 스타트업",
-          "본문·분류 키워드: ai, it, 모바일, 스타트업",
-          "공고 유형: contest",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-04T04:29:04+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
-          "source_post_id": "112682",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-29",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 13,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "한국벤처투자스타트업에날개를대국민ai영상공모전special|한국벤처투자|2026-12-29"
     },
     {
       "id": "7ee2aaac09b3e9df5a9c",
@@ -8895,7 +8241,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -8953,7 +8299,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 400만원",
       "location": "",
@@ -9011,7 +8357,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -9070,7 +8416,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -9128,7 +8474,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -9187,7 +8533,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "대학생",
       "benefits": "상금 2500만원",
       "location": "",
@@ -9245,7 +8591,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 14,
+      "d_day": 13,
       "eligibility": "직장인/일반인",
       "benefits": "상금 950만원",
       "location": "",
@@ -9259,6 +8605,71 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "제5회한국여성작가회화공모전kwomeninparis|주소화소|2026-12-30"
+    },
+    {
+      "id": "2a211f66a13b5ba4608e",
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전 SPECIAL",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
+      "organizer": "한국벤처투자",
+      "summary": "위비티 등록 분야: 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
+      "primary_type": "contest",
+      "field_tags": [
+        "AI",
+        "소프트웨어",
+        "웹·앱",
+        "창업"
+      ],
+      "audience_tags": [
+        "창업자·기업"
+      ],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai, 스타트업",
+          "본문·분류 키워드: ai, it, 모바일, 스타트업",
+          "공고 유형: contest",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-04T04:29:04+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
+          "source_post_id": "112682",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-17T08:59:03+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2026-12-30",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 13,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "한국벤처투자스타트업에날개를대국민ai영상공모전special|한국벤처투자|2026-12-30"
     },
     {
       "id": "80aac805aaa446ec9db8",
@@ -9303,7 +8714,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -9361,7 +8772,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -9377,92 +8788,6 @@
       ],
       "is_manual_reviewed": false,
       "dedupe_key": "울산항해상벙커링솔루션아이디어공모전개최|울산항만공사|2026-12-31"
-    },
-    {
-      "id": "a0194d1ffb3570ec931c",
-      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "source_name": "씽굿",
-      "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189",
-      "organizer": "중앙대학교",
-      "summary": "위비티 등록 분야: 웹/모바일/IT. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "AI",
-        "게임",
-        "디지털 콘텐츠",
-        "소프트웨어",
-        "웹·앱"
-      ],
-      "audience_tags": [
-        "대학생"
-      ],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai, 콘텐츠, 콘텐츠 제작",
-          "본문·분류 키워드: ai, it, 모바일, 웹",
-          "공고 유형: contest",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
-          "본문·분류 키워드: ai, 게임, 생성형 ai, 소프트웨어",
-          "본문·분류 키워드: ai, 콘텐츠, 콘텐츠 제작"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-10-21T06:34:00+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/358358",
-          "source_post_id": "358358",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "thinkcontest",
-          "source_name": "씽굿",
-          "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189",
-          "source_post_id": "112189",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-          "source_post_id": "111800",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-31",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 15,
-      "eligibility": "기타",
-      "benefits": "상금 30만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2026ai플레이콘텐츠제작공모전|중앙대학교|2026-12-31"
     },
     {
       "id": "9c0a0ea5dfb91a717e57",
@@ -9508,7 +8833,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 30만원",
       "location": "",
@@ -9564,7 +8889,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -9622,7 +8947,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2300만원",
       "location": "",
@@ -9681,7 +9006,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생",
       "benefits": "상금 170만원",
       "location": "",
@@ -9739,7 +9064,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생",
       "benefits": "상금 1300만원",
       "location": "",
@@ -9799,7 +9124,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 1200만원",
       "location": "",
@@ -9863,7 +9188,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -9901,7 +9226,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -9910,7 +9235,7 @@
           "source_post_id": "175783",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -9920,7 +9245,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -9978,7 +9303,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -10016,7 +9341,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -10025,7 +9350,7 @@
           "source_post_id": "176076",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -10035,7 +9360,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -10094,7 +9419,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -10154,7 +9479,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "청소년, 대학생",
       "benefits": "상금 30000만원",
       "location": "",
@@ -10213,7 +9538,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -10271,7 +9596,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -10329,7 +9654,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -10387,7 +9712,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -10445,7 +9770,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -10503,7 +9828,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -10562,7 +9887,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -10620,7 +9945,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 50만원",
       "location": "",
@@ -10634,81 +9959,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "2027년도제8회미니픽션신인상공모|한국미니픽션작가회|2026-12-31"
-    },
-    {
-      "id": "56ce10f2ec9f62c40bbc",
-      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
-      "organizer": "교육부, 한국장학재단",
-      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "AI",
-        "게임",
-        "소프트웨어"
-      ],
-      "audience_tags": [
-        "청소년"
-      ],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai, 게임, 소프트웨어",
-          "공고 유형: contest",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
-          "본문·분류 키워드: ai"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-13T16:30:46+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "linkareer",
-          "source_name": "링커리어",
-          "source_url": "https://linkareer.com/activity/371007",
-          "source_post_id": "371007",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        },
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
-          "source_post_id": "112818",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2026-12-31",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 15,
-      "eligibility": "청소년",
-      "benefits": "상금 3000만원",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-14T16:46:32+09:00",
-      "change_flags": [
-        "eligibility",
-        "benefits"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ai온이음dream챌린지ai경진대회|교육부한국장학재단|2026-12-31"
     },
     {
       "id": "1f6c306d8680933892d8",
@@ -10752,7 +10002,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -10814,7 +10064,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 600만원",
       "location": "",
@@ -10854,7 +10104,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -10863,7 +10113,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -10873,7 +10123,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -10937,7 +10187,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -10994,7 +10244,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11053,7 +10303,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11113,7 +10363,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11173,7 +10423,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11234,7 +10484,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11295,7 +10545,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 60만원",
       "location": "",
@@ -11353,7 +10603,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -11411,7 +10661,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11470,7 +10720,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11511,7 +10761,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-07-30T16:37:20+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "manual",
@@ -11520,7 +10770,7 @@
           "source_post_id": "kocca-326D00034004",
           "kind": "official",
           "priority": 120,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -11530,7 +10780,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11590,7 +10840,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -11648,7 +10898,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 180만원",
       "location": "",
@@ -11706,7 +10956,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11766,7 +11016,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -11827,7 +11077,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -11886,7 +11136,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -11945,7 +11195,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 100만원",
       "location": "",
@@ -12007,7 +11257,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -12065,7 +11315,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -12123,7 +11373,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -12181,7 +11431,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 10000만원",
       "location": "",
@@ -12239,7 +11489,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생",
       "benefits": "상금 90만원",
       "location": "",
@@ -12298,7 +11548,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 400만원",
       "location": "",
@@ -12357,7 +11607,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 30만원",
       "location": "",
@@ -12415,7 +11665,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -12474,7 +11724,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1230만원",
       "location": "",
@@ -12532,7 +11782,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 75만원",
       "location": "",
@@ -12590,7 +11840,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 5만원",
       "location": "",
@@ -12648,7 +11898,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -12706,7 +11956,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -12764,7 +12014,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -12822,7 +12072,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -12880,7 +12130,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "청소년",
       "benefits": "상금 650만원",
       "location": "",
@@ -12947,7 +12197,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "직장인/일반인",
       "benefits": "상금 1100만원",
       "location": "",
@@ -13005,7 +12255,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 360만원",
       "location": "",
@@ -13063,7 +12313,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 5000만원",
       "location": "",
@@ -13124,7 +12374,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 1500만원",
       "location": "",
@@ -13163,7 +12413,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -13172,7 +12422,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -13182,7 +12432,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -13249,7 +12499,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 15,
+      "d_day": 14,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 800만원",
       "location": "",
@@ -13263,6 +12513,166 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "통합진에어항공기디자인음원공모전|진에어|2026-12-31"
+    },
+    {
+      "id": "a0194d1ffb3570ec931c",
+      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+      "source_name": "씽굿",
+      "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189",
+      "organizer": "중앙대학교",
+      "summary": "위비티 등록 분야: 웹/모바일/IT. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "contest",
+      "field_tags": [
+        "AI",
+        "게임",
+        "디지털 콘텐츠",
+        "소프트웨어",
+        "웹·앱"
+      ],
+      "audience_tags": [
+        "대학생"
+      ],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai, 콘텐츠, 콘텐츠 제작",
+          "본문·분류 키워드: ai, it, 모바일, 웹",
+          "공고 유형: contest",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
+          "본문·분류 키워드: ai, 게임, 생성형 ai, 소프트웨어",
+          "본문·분류 키워드: ai, 콘텐츠, 콘텐츠 제작"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-10-21T06:34:00+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "linkareer",
+          "source_name": "링커리어",
+          "source_url": "https://linkareer.com/activity/358358",
+          "source_post_id": "358358",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "thinkcontest",
+          "source_name": "씽굿",
+          "source_url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189",
+          "source_post_id": "112189",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+          "source_post_id": "111800",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2027-01-01",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 15,
+      "eligibility": "기타",
+      "benefits": "상금 30만원",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "2026ai플레이콘텐츠제작공모전|중앙대학교|2027-01-01"
+    },
+    {
+      "id": "56ce10f2ec9f62c40bbc",
+      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
+      "organizer": "교육부, 한국장학재단",
+      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "contest",
+      "field_tags": [
+        "AI",
+        "게임",
+        "소프트웨어"
+      ],
+      "audience_tags": [
+        "청소년"
+      ],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai, 게임, 소프트웨어",
+          "공고 유형: contest",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능",
+          "본문·분류 키워드: ai"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-13T16:30:46+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "linkareer",
+          "source_name": "링커리어",
+          "source_url": "https://linkareer.com/activity/371007",
+          "source_post_id": "371007",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        },
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
+          "source_post_id": "112818",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-16T17:29:10+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2027-01-01",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 15,
+      "eligibility": "청소년",
+      "benefits": "상금 3000만원",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ai온이음dream챌린지ai경진대회|교육부한국장학재단|2027-01-01"
     },
     {
       "id": "df1f860259cfb7b3fb38",
@@ -13309,7 +12719,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 16,
+      "d_day": 15,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 140만원",
       "location": "",
@@ -13368,7 +12778,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 17,
+      "d_day": 16,
       "eligibility": "대학생",
       "benefits": "상금 300만원",
       "location": "",
@@ -13428,7 +12838,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 17,
+      "d_day": 16,
       "eligibility": "청소년, 대학생",
       "benefits": "상금 200만원",
       "location": "",
@@ -13489,7 +12899,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 18,
+      "d_day": 17,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -13547,7 +12957,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 18,
+      "d_day": 17,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 6600만원",
       "location": "",
@@ -13588,7 +12998,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-05T09:54:01+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "gcon",
@@ -13597,7 +13007,7 @@
           "source_post_id": "11245",
           "kind": "official",
           "priority": 100,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -13607,7 +13017,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 19,
+      "d_day": 18,
       "eligibility": "",
       "benefits": "- 입주기업(공간지원) 4인실 4개사 - 가상오피스 10개사 내외",
       "location": "경기",
@@ -13646,7 +13056,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "momo365",
@@ -13655,7 +13065,7 @@
           "source_post_id": "181105",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -13665,7 +13075,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 19,
+      "d_day": 18,
       "eligibility": "",
       "benefits": "",
       "location": "대구",
@@ -13711,7 +13121,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-04T04:29:04+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "linkareer",
@@ -13739,7 +13149,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 19,
+      "d_day": 18,
       "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음, 기타",
       "benefits": "상금 60만원",
       "location": "",
@@ -13798,7 +13208,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 19,
+      "d_day": 18,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 220만원",
       "location": "",
@@ -13856,7 +13266,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 19,
+      "d_day": 18,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -13914,7 +13324,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 20,
+      "d_day": 19,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -13973,7 +13383,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 20,
+      "d_day": 19,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 5024만원",
       "location": "",
@@ -14032,7 +13442,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 20,
+      "d_day": 19,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 5000만원",
       "location": "",
@@ -14046,69 +13456,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "뉴테이크ai영상공모전newtakeonai|뉴테이크|2027-01-05"
-    },
-    {
-      "id": "2a0d15852c53c93b9e2d",
-      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112589",
-      "organizer": "뉴테이크",
-      "summary": "위비티 등록 분야: 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
-      "primary_type": "contest",
-      "field_tags": [
-        "게임",
-        "AI",
-        "소프트웨어",
-        "웹·앱"
-      ],
-      "audience_tags": [],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai, it, 게임, 모바일",
-          "공고 유형: contest",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-11-27T10:41:27+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112589",
-          "source_post_id": "112589",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2027-01-05",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 20,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "뉴테이크ai영상공모전newtakeonaispecialidea|뉴테이크|2027-01-05"
     },
     {
       "id": "8cbfa00186770b437432",
@@ -14153,7 +13500,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 20,
+      "d_day": 19,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1600만원",
       "location": "",
@@ -14212,7 +13559,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 20,
+      "d_day": 19,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -14271,7 +13618,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 20,
+      "d_day": 19,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2000만원",
       "location": "",
@@ -14329,7 +13676,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 21,
+      "d_day": 20,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -14343,6 +13690,69 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "2027제2회유스스타뮤지컬콩쿠르|예술사회적협동조합그린나래|2027-01-06"
+    },
+    {
+      "id": "2a0d15852c53c93b9e2d",
+      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112589",
+      "organizer": "뉴테이크",
+      "summary": "위비티 등록 분야: 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
+      "primary_type": "contest",
+      "field_tags": [
+        "게임",
+        "AI",
+        "소프트웨어",
+        "웹·앱"
+      ],
+      "audience_tags": [],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai, it, 게임, 모바일",
+          "공고 유형: contest",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-11-27T10:41:27+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112589",
+          "source_post_id": "112589",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-17T08:59:03+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2027-01-06",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 20,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "뉴테이크ai영상공모전newtakeonaispecialidea|뉴테이크|2027-01-06"
     },
     {
       "id": "86e0ebd4cfcda2972bc9",
@@ -14369,7 +13779,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -14378,7 +13788,7 @@
           "source_post_id": "179999",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -14388,7 +13798,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 22,
+      "d_day": 21,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -14431,7 +13841,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "linkareer",
@@ -14459,7 +13869,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 22,
+      "d_day": 21,
       "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음, 기타",
       "benefits": "상금 5,000,000원",
       "location": "",
@@ -14522,7 +13932,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 22,
+      "d_day": 21,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -14581,7 +13991,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 22,
+      "d_day": 21,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1400만원",
       "location": "",
@@ -14640,7 +14050,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 22,
+      "d_day": 21,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 160만원",
       "location": "",
@@ -14677,7 +14087,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-16T17:29:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "momo365",
@@ -14686,7 +14096,7 @@
           "source_post_id": "181179",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -14696,7 +14106,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 23,
+      "d_day": 22,
       "eligibility": "",
       "benefits": "",
       "location": "전국",
@@ -14755,7 +14165,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 23,
+      "d_day": 22,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -14815,7 +14225,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 23,
+      "d_day": 22,
       "eligibility": "청소년",
       "benefits": "상금 60만원",
       "location": "",
@@ -14875,7 +14285,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 450만원",
       "location": "",
@@ -14935,7 +14345,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "",
       "location": "",
@@ -14995,7 +14405,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대학생",
       "benefits": "상금 100만원",
       "location": "",
@@ -15055,7 +14465,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대학생",
       "benefits": "상금 350만원",
       "location": "",
@@ -15113,7 +14523,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -15176,7 +14586,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 80만원",
       "location": "",
@@ -15244,7 +14654,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 5만원",
       "location": "",
@@ -15303,7 +14713,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1만원",
       "location": "",
@@ -15362,7 +14772,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -15424,7 +14834,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 150만원",
       "location": "",
@@ -15484,7 +14894,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대학생",
       "benefits": "상금 150만원",
       "location": "",
@@ -15543,7 +14953,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -15602,7 +15012,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1080만원",
       "location": "",
@@ -15660,7 +15070,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 600만원",
       "location": "",
@@ -15718,7 +15128,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 25,
+      "d_day": 24,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1100만원",
       "location": "",
@@ -15777,7 +15187,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 26,
+      "d_day": 25,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 200만원",
       "location": "",
@@ -15791,6 +15201,65 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "왕건카레전국ai숏폼공모전|수라메이커즈|2027-01-11"
+    },
+    {
+      "id": "9bb71f8ab2b462f29ebc",
+      "title": "K-뷰티 B2B 프라이빗 엑스포-Build Up & Scale Up 2027",
+      "source_name": "이벤터스",
+      "source_url": "https://event-us.kr/sloc/event/142292",
+      "organizer": "슬록",
+      "summary": "세미나, 밋업, 시향체험, 네트워킹이 하루에 이뤄지는 K-뷰티 B2B행사입니다. OEM.ODM, 패키징, 원료, 디바이스, 글로벌마케팅 및 수출인증까지 2027년 K-뷰티 전략을 한번에 만나세요.",
+      "primary_type": "event",
+      "field_tags": [
+        "디자인"
+      ],
+      "audience_tags": [],
+      "status": "open",
+      "relevance": {
+        "score": 47,
+        "reasons": [
+          "공고 유형: event",
+          "IT·게임 전문 출처",
+          "분야 탭: 디자인·영상 (디자인)"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-17T08:59:03+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "eventus",
+          "source_name": "이벤터스",
+          "source_url": "https://event-us.kr/sloc/event/142292",
+          "source_post_id": "142292",
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2026-12-17T08:59:03+09:00"
+        }
+      ],
+      "application_url": "https://event-us.kr/sloc/event/142292",
+      "document_url": null,
+      "recruit_start": "2026-12-14",
+      "recruit_end": "2027-01-12",
+      "event_start": "2027-01-15",
+      "event_end": "2027-01-15",
+      "date_kind": "exact",
+      "d_day": 26,
+      "eligibility": "",
+      "benefits": "",
+      "location": "서울 마포구",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "design_media",
+      "regions": [
+        "서울"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "k뷰티b2b프라이빗엑스포buildupscaleup2027|슬록|2027-01-12"
     },
     {
       "id": "b107537bf072893b51e8",
@@ -15819,7 +15288,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-30T09:05:28+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "linkareer",
@@ -15847,7 +15316,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 29,
+      "d_day": 28,
       "eligibility": "어린이, 초등학생, 중학생, 고등학생",
       "benefits": "상금 100만원",
       "location": "",
@@ -15865,66 +15334,6 @@
       ],
       "is_manual_reviewed": false,
       "dedupe_key": "제6회wonderchild창의발명대회|gia마이크로스쿨매경미디어그룹매경비즈|2027-01-14"
-    },
-    {
-      "id": "d1f87790ee1dee580f0f",
-      "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) SPECIAL IDEA",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
-      "organizer": "Da-Ho Construction Co., Ltd.",
-      "summary": "위비티 등록 분야: 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
-      "primary_type": "contest",
-      "field_tags": [
-        "영상"
-      ],
-      "audience_tags": [],
-      "status": "open",
-      "relevance": {
-        "score": 36,
-        "reasons": [
-          "본문·분류 키워드: it, 모바일, 웹",
-          "공고 유형: contest",
-          "제목 분야 우선: 혼합된 원본 IT 분류는 보조 근거",
-          "분야 탭: 디자인·영상 (영상)"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
-          "source_post_id": "110179",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2027-01-15",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 30,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "design_media",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "7thdahoawardasianinternationalshortfilmcompetition단편영화공모전specialidea|dahoconstructioncoltd|2027-01-15"
     },
     {
       "id": "0528f5db8f4a9e44fc64",
@@ -15969,7 +15378,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -16027,7 +15436,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -16071,7 +15480,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-16T17:29:10+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "nipa",
@@ -16080,7 +15489,7 @@
           "source_post_id": "17036",
           "kind": "official",
           "priority": 100,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -16090,7 +15499,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -16148,7 +15557,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 600만원",
       "location": "",
@@ -16207,7 +15616,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 6000만원",
       "location": "",
@@ -16266,7 +15675,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "대학생",
       "benefits": "상금 350만원",
       "location": "",
@@ -16324,7 +15733,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 30,
+      "d_day": 29,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 600만원",
       "location": "",
@@ -16338,6 +15747,66 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "사랑의열매배분사업아이디어공모전|사회복지공동모금회|2027-01-15"
+    },
+    {
+      "id": "d1f87790ee1dee580f0f",
+      "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) SPECIAL IDEA",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
+      "organizer": "Da-Ho Construction Co., Ltd.",
+      "summary": "위비티 등록 분야: 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
+      "primary_type": "contest",
+      "field_tags": [
+        "영상"
+      ],
+      "audience_tags": [],
+      "status": "open",
+      "relevance": {
+        "score": 36,
+        "reasons": [
+          "본문·분류 키워드: it, 모바일, 웹",
+          "공고 유형: contest",
+          "제목 분야 우선: 혼합된 원본 IT 분류는 보조 근거",
+          "분야 탭: 디자인·영상 (영상)"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-09-08T14:40:59+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
+          "source_post_id": "110179",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-17T08:59:03+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2027-01-16",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 30,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "design_media",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "7thdahoawardasianinternationalshortfilmcompetition단편영화공모전specialidea|dahoconstructioncoltd|2027-01-16"
     },
     {
       "id": "0d8ef7e377d6f84e3d83",
@@ -16383,7 +15852,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 32,
+      "d_day": 31,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -16442,7 +15911,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 32,
+      "d_day": 31,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -16500,7 +15969,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 32,
+      "d_day": 31,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -16558,7 +16027,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 33,
+      "d_day": 32,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -16616,7 +16085,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 33,
+      "d_day": 32,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -16674,7 +16143,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 33,
+      "d_day": 32,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 10000만원",
       "location": "",
@@ -16733,7 +16202,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 33,
+      "d_day": 32,
       "eligibility": "대학생",
       "benefits": "상금 12000만원",
       "location": "",
@@ -16792,7 +16261,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 33,
+      "d_day": 32,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 90만원",
       "location": "",
@@ -16850,7 +16319,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 34,
+      "d_day": 33,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -16908,7 +16377,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 35,
+      "d_day": 34,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -16967,7 +16436,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 35,
+      "d_day": 34,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 580만원",
       "location": "",
@@ -17025,7 +16494,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 35,
+      "d_day": 34,
       "eligibility": "청소년",
       "benefits": "상금 31만원",
       "location": "",
@@ -17062,7 +16531,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "momo365",
@@ -17071,7 +16540,7 @@
           "source_post_id": "181141",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -17081,7 +16550,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 37,
+      "d_day": 36,
       "eligibility": "",
       "benefits": "",
       "location": "전남광주",
@@ -17118,7 +16587,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "momo365",
@@ -17127,7 +16596,7 @@
           "source_post_id": "181121",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -17137,7 +16606,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 37,
+      "d_day": 36,
       "eligibility": "",
       "benefits": "",
       "location": "전남광주",
@@ -17196,7 +16665,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 37,
+      "d_day": 36,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 1000만원",
       "location": "",
@@ -17256,7 +16725,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 37,
+      "d_day": 36,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 50000만원",
       "location": "",
@@ -17314,7 +16783,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 39,
+      "d_day": 38,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1020만원",
       "location": "",
@@ -17358,7 +16827,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-08T15:04:51+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "linkareer",
@@ -17382,7 +16851,7 @@
       "application_url": null,
       "document_url": null,
       "recruit_start": null,
-      "recruit_end": "2027-01-24",
+      "recruit_end": "2027-01-25",
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
@@ -17396,10 +16865,12 @@
       "domain": "it",
       "regions": [],
       "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
       "is_manual_reviewed": false,
-      "dedupe_key": "한국인공지능올림피아드koai2027|한국정보기술진흥원|2027-01-24"
+      "dedupe_key": "한국인공지능올림피아드koai2027|한국정보기술진흥원|2027-01-25"
     },
     {
       "id": "07fd7d4f93879bc12eda",
@@ -17444,7 +16915,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 42,
+      "d_day": 41,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -17502,7 +16973,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 44,
+      "d_day": 43,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 200만원",
       "location": "",
@@ -17561,7 +17032,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 44,
+      "d_day": 43,
       "eligibility": "대학생",
       "benefits": "상금 100만원",
       "location": "",
@@ -17620,7 +17091,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 45,
+      "d_day": 44,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 400만원",
       "location": "",
@@ -17679,7 +17150,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 45,
+      "d_day": 44,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 400만원",
       "location": "",
@@ -17737,7 +17208,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 45,
+      "d_day": 44,
       "eligibility": "청소년",
       "benefits": "상금 110만원",
       "location": "",
@@ -17796,7 +17267,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 120만원",
       "location": "",
@@ -17854,7 +17325,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -17912,7 +17383,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 4500만원",
       "location": "",
@@ -17970,7 +17441,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 800만원",
       "location": "",
@@ -18030,7 +17501,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 550만원",
       "location": "",
@@ -18092,7 +17563,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -18150,7 +17621,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 87만원",
       "location": "",
@@ -18208,7 +17679,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 340만원",
       "location": "",
@@ -18269,7 +17740,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 34만원",
       "location": "",
@@ -18334,7 +17805,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "청소년, 대학생",
       "benefits": "상금 1000만원",
       "location": "",
@@ -18392,7 +17863,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -18450,7 +17921,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "직장인/일반인",
       "benefits": "",
       "location": "",
@@ -18512,7 +17983,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -18570,7 +18041,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -18628,7 +18099,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 300만원",
       "location": "",
@@ -18686,7 +18157,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 7200만원",
       "location": "",
@@ -18744,7 +18215,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -18804,7 +18275,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 46,
+      "d_day": 45,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 20만원",
       "location": "",
@@ -18863,7 +18334,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 47,
+      "d_day": 46,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 10000만원",
       "location": "",
@@ -18923,7 +18394,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 47,
+      "d_day": 46,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -18981,7 +18452,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 47,
+      "d_day": 46,
       "eligibility": "직장인/일반인",
       "benefits": "상금 600만원",
       "location": "",
@@ -19040,7 +18511,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 49,
+      "d_day": 48,
       "eligibility": "대학생",
       "benefits": "상금 5700만원",
       "location": "",
@@ -19109,7 +18580,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 50,
+      "d_day": 49,
       "eligibility": "대학생, 직장인/일반인",
       "benefits": "상금 2100만원",
       "location": "",
@@ -19167,7 +18638,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 52,
+      "d_day": 51,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -19209,7 +18680,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-04T04:29:04+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "linkareer",
@@ -19237,7 +18708,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 54,
+      "d_day": 53,
       "eligibility": "중학생, 고등학생",
       "benefits": "",
       "location": "",
@@ -19295,7 +18766,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 58,
+      "d_day": 57,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -19353,7 +18824,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 61,
+      "d_day": 60,
       "eligibility": "대학생",
       "benefits": "",
       "location": "",
@@ -19413,7 +18884,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 61,
+      "d_day": 60,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2250만원",
       "location": "",
@@ -19471,7 +18942,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 61,
+      "d_day": 60,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -19529,7 +19000,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 63,
+      "d_day": 62,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -19587,7 +19058,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 63,
+      "d_day": 62,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -19646,7 +19117,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 63,
+      "d_day": 62,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -19704,7 +19175,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 64,
+      "d_day": 63,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -19763,7 +19234,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 67,
+      "d_day": 66,
       "eligibility": "청소년",
       "benefits": "",
       "location": "",
@@ -19824,7 +19295,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 70,
+      "d_day": 69,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2000만원",
       "location": "",
@@ -19882,7 +19353,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 70,
+      "d_day": 69,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 685만원",
       "location": "",
@@ -19940,7 +19411,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 71,
+      "d_day": 70,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -20001,7 +19472,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 71,
+      "d_day": 70,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2000만원",
       "location": "",
@@ -20059,7 +19530,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 72,
+      "d_day": 71,
       "eligibility": "대학생",
       "benefits": "상금 2000만원",
       "location": "",
@@ -20117,7 +19588,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 72,
+      "d_day": 71,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -20131,67 +19602,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "제8회보리개똥이네놀이터창작동화공모전|개똥이네놀이터|2027-02-26"
-    },
-    {
-      "id": "075d7e4d01efb815e589",
-      "title": "2027 레드버튼 보드게임 공모전",
-      "source_name": "위비티",
-      "source_url": "https://www.wevity.com/?c=find&s=1&mode=future&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
-      "organizer": "(주)레드버튼",
-      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "contest",
-      "field_tags": [
-        "게임",
-        "소프트웨어"
-      ],
-      "audience_tags": [],
-      "status": "open",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임, 소프트웨어",
-          "공고 유형: contest",
-          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
-      "sources": [
-        {
-          "source_id": "wevity",
-          "source_name": "위비티",
-          "source_url": "https://www.wevity.com/?c=find&s=1&mode=future&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
-          "source_post_id": "112650",
-          "kind": "aggregate",
-          "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": "2027-02-28",
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "exact",
-      "d_day": 74,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": "2026-12-08T15:04:51+09:00",
-      "change_flags": [
-        "recruit_end"
-      ],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2027레드버튼보드게임공모전|주레드버튼|2027-02-28"
     },
     {
       "id": "db8b0f3e1536bcc55a2f",
@@ -20236,7 +19646,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 74,
+      "d_day": 73,
       "eligibility": "대학생",
       "benefits": "상금 5000만원",
       "location": "",
@@ -20281,7 +19691,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "thinkcontest",
@@ -20290,7 +19700,7 @@
           "source_post_id": "113340",
           "kind": "aggregate",
           "priority": 40,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -20300,7 +19710,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 74,
+      "d_day": 73,
       "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
       "benefits": "상금 200만원",
       "location": "",
@@ -20359,7 +19769,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 74,
+      "d_day": 73,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 200만원",
       "location": "",
@@ -20418,7 +19828,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 74,
+      "d_day": 73,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 500만원",
       "location": "",
@@ -20479,7 +19889,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 74,
+      "d_day": 73,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -20493,6 +19903,67 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "키위제1회웹소설공모전당신의이야기를연재하세요|키위웹툰|2027-02-28"
+    },
+    {
+      "id": "075d7e4d01efb815e589",
+      "title": "2027 레드버튼 보드게임 공모전",
+      "source_name": "위비티",
+      "source_url": "https://www.wevity.com/?c=find&s=1&mode=future&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
+      "organizer": "(주)레드버튼",
+      "summary": "위비티 등록 분야: 게임/소프트웨어. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "contest",
+      "field_tags": [
+        "게임",
+        "소프트웨어"
+      ],
+      "audience_tags": [],
+      "status": "open",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임, 소프트웨어",
+          "공고 유형: contest",
+          "원본 분류상 게임·IT·디지털 콘텐츠로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
+      "sources": [
+        {
+          "source_id": "wevity",
+          "source_name": "위비티",
+          "source_url": "https://www.wevity.com/?c=find&s=1&mode=future&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
+          "source_post_id": "112650",
+          "kind": "aggregate",
+          "priority": 40,
+          "fetched_at": "2026-12-17T08:59:03+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": "2027-03-01",
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "exact",
+      "d_day": 74,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": "2026-12-17T08:59:03+09:00",
+      "change_flags": [
+        "recruit_end"
+      ],
+      "is_manual_reviewed": false,
+      "dedupe_key": "2027레드버튼보드게임공모전|주레드버튼|2027-03-01"
     },
     {
       "id": "ba06254b5b65f246a557",
@@ -20537,7 +20008,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 75,
+      "d_day": 74,
       "eligibility": "대학생",
       "benefits": "상금 135만원",
       "location": "",
@@ -20595,7 +20066,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 75,
+      "d_day": 74,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -20653,7 +20124,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 85,
+      "d_day": 84,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1100만원",
       "location": "",
@@ -20712,7 +20183,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 105,
+      "d_day": 104,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2000만원",
       "location": "",
@@ -20770,7 +20241,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 105,
+      "d_day": 104,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 30000만원",
       "location": "",
@@ -20828,7 +20299,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 105,
+      "d_day": 104,
       "eligibility": "대학생",
       "benefits": "상금 5200만원",
       "location": "",
@@ -20890,7 +20361,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 105,
+      "d_day": 104,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 650만원",
       "location": "",
@@ -20950,7 +20421,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 105,
+      "d_day": 104,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 400만원",
       "location": "",
@@ -21008,7 +20479,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 135,
+      "d_day": 134,
       "eligibility": "대상 제한 없음",
       "benefits": "",
       "location": "",
@@ -21066,7 +20537,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 135,
+      "d_day": 134,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 400만원",
       "location": "",
@@ -21124,7 +20595,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 135,
+      "d_day": 134,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 420만원",
       "location": "",
@@ -21185,7 +20656,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 136,
+      "d_day": 135,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 5000만원",
       "location": "",
@@ -21243,7 +20714,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 166,
+      "d_day": 165,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -21300,7 +20771,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 168,
+      "d_day": 167,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21358,7 +20829,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 175,
+      "d_day": 174,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 100만원",
       "location": "",
@@ -21416,7 +20887,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 233,
+      "d_day": 232,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 610만원",
       "location": "",
@@ -21474,7 +20945,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 258,
+      "d_day": 257,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 3000만원",
       "location": "",
@@ -21533,7 +21004,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 288,
+      "d_day": 287,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 2000만원",
       "location": "",
@@ -21592,7 +21063,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 317,
+      "d_day": 316,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21653,7 +21124,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 335,
+      "d_day": 334,
       "eligibility": "대상 제한 없음",
       "benefits": "상금 1000만원",
       "location": "",
@@ -21691,7 +21162,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-07T03:44:26+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -21700,7 +21171,7 @@
           "source_post_id": "171419",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -21710,7 +21181,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 380,
+      "d_day": 379,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21750,7 +21221,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-24T12:56:38+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "kstartup",
@@ -21759,7 +21230,7 @@
           "source_post_id": "176286",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -21769,7 +21240,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 380,
+      "d_day": 379,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21808,7 +21279,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -21817,7 +21288,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -21827,7 +21298,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 382,
+      "d_day": 381,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21867,7 +21338,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -21876,7 +21347,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -21886,7 +21357,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 384,
+      "d_day": 383,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21927,7 +21398,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-03T00:04:44+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -21936,7 +21407,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -21946,7 +21417,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 384,
+      "d_day": 383,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -21985,7 +21456,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-24T12:56:38+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -21994,7 +21465,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -22004,7 +21475,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 390,
+      "d_day": 389,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -22061,7 +21532,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 411,
+      "d_day": 410,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -22102,7 +21573,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-15T22:51:49+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -22111,7 +21582,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -22121,7 +21592,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 411,
+      "d_day": 410,
       "eligibility": "",
       "benefits": "",
       "location": "",
@@ -22160,7 +21631,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-08T15:04:51+09:00",
-      "last_seen_at": "2026-12-16T17:29:10+09:00",
+      "last_seen_at": "2026-12-17T08:59:03+09:00",
       "sources": [
         {
           "source_id": "dev_event",
@@ -22169,7 +21640,7 @@
           "source_post_id": null,
           "kind": "specialist",
           "priority": 60,
-          "fetched_at": "2026-12-16T17:29:10+09:00"
+          "fetched_at": "2026-12-17T08:59:03+09:00"
         }
       ],
       "application_url": null,
@@ -22179,7 +21650,7 @@
       "event_start": null,
       "event_end": null,
       "date_kind": "exact",
-      "d_day": 465,
+      "d_day": 464,
       "eligibility": "",
       "benefits": "",
       "location": "",
