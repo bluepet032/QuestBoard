@@ -1,248 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T08:29:55+09:00",
+  "generated_at": "2026-12-31T09:00:51+09:00",
   "items": [
-    {
-      "id": "0227f20627019a28a595",
-      "title": "2027 AI Career Up Day (TFM 4번째 Tech 밋업)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://2026-friend-mixer-conference.vercel.app/",
-      "organizer": "TFM",
-      "summary": "- 분류: 오프라인(경기 성남), 무료, 세미나, AI - 주최: TFM - 일시: 01. 16(토) 13:00 ~ 01. 16(토) 17:00",
-      "primary_type": "event",
-      "field_tags": [
-        "AI"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai",
-          "공고 유형: event",
-          "IT·게임 전문 출처"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-29T10:47:57+09:00",
-      "last_seen_at": "2026-12-30T08:29:55+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://2026-friend-mixer-conference.vercel.app/",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-30T08:29:55+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-16",
-      "event_end": "2027-01-16",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "경기"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2027aicareerupdaytfm4번째tech밋업|tfm|"
-    },
-    {
-      "id": "f2f46c7f1e061462e14e",
-      "title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
-      "organizer": "인디부",
-      "summary": "- 분류: 오프라인(부산), 무료, 대회, 기술일반 - 주최: 인디부 - 일시: 01. 29(금) 15:00 ~ 01. 31(일) 12:00",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "게임"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임",
-          "공고 유형: hackathon",
-          "IT·게임 전문 출처",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-29T10:47:57+09:00",
-      "last_seen_at": "2026-12-30T08:29:55+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-30T08:29:55+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-31",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "부산"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ggj27busanindiebu글로벌게임잼2027부산|인디부|"
-    },
-    {
-      "id": "9d41498856eab26f675e",
-      "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
-      "organizer": "유타대학교 아시아캠퍼스",
-      "summary": "- 분류: 오프라인(인천), 무료, 대회, 기술일반 - 주최: 유타대학교 아시아캠퍼스 - 일시: 01. 29(금) ~ 01. 31(일) 18:00",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "게임"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임",
-          "공고 유형: hackathon",
-          "IT·게임 전문 출처",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-29T10:47:57+09:00",
-      "last_seen_at": "2026-12-30T08:29:55+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-30T08:29:55+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-31",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "인천"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ggj27incheonutahasiacampus글로벌게임잼2027인천|유타대학교아시아캠퍼스|"
-    },
-    {
-      "id": "b1f73a75b809d796c7c5",
-      "title": "GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://hackon.kr/e/a197e855",
-      "organizer": "HACK:ON",
-      "summary": "- 분류: 온라인, 무료, 대회, 기술일반 - 주최: HACK:ON - 일시: 01. 29(금) 19:00 ~ 01. 31(일)",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "게임"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임",
-          "공고 유형: hackathon",
-          "IT·게임 전문 출처",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-19T06:54:04+09:00",
-      "last_seen_at": "2026-12-30T08:29:55+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://hackon.kr/e/a197e855",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-30T08:29:55+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-31",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "online",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ggj27hackononline글로벌게임잼2027온라인|hackon|"
-    },
     {
       "id": "679238eaf29512dd0573",
       "title": "[부산] 2026년 게임ㆍ콘텐츠 기업을 위한 무료 법률 자문 오피스아워 상시 모집 공고",
@@ -267,7 +26,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-07-30T16:37:20+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -276,7 +35,7 @@
           "source_post_id": "PBLN_000000000123841",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -326,7 +85,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -335,7 +94,7 @@
           "source_post_id": "PBLN_000000000119967",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -387,7 +146,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -396,7 +155,7 @@
           "source_post_id": "PBLN_000000000123844",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -448,7 +207,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -457,7 +216,7 @@
           "source_post_id": "PBLN_000000000119255",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -508,7 +267,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -517,7 +276,7 @@
           "source_post_id": "PBLN_000000000127227",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -571,7 +330,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -580,7 +339,7 @@
           "source_post_id": "PBLN_000000000122497",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -628,7 +387,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-08T15:04:51+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -637,7 +396,7 @@
           "source_post_id": "PBLN_000000000128290",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -688,7 +447,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-20T09:34:58+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -697,7 +456,7 @@
           "source_post_id": "PBLN_000000000128016",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -746,7 +505,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-17T10:50:57+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -755,7 +514,7 @@
           "source_post_id": "PBLN_000000000127939",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -805,7 +564,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-24T06:21:18+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -814,7 +573,7 @@
           "source_post_id": "PBLN_000000000127373",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -843,9 +602,9 @@
       "id": "6d936ef49bafb04b38b9",
       "title": "[전북] 인공지능 분야 기술지도 희망기업 모집 상시 공고(AI융합 지능형 농업 생태계 구축 사업)",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000126776",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&condition=searchPblancNm&condition1=AND&keyword=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&pblancId=PBLN_000000000126776",
       "organizer": "전북테크노파크",
-      "summary": "기업마당 공개 지원사업 · 기술 · 검색어 AI. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "summary": "기업마당 공개 지원사업 · 기술 · 검색어 인공지능. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "support",
       "field_tags": [
         "AI"
@@ -862,16 +621,16 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-28T23:26:13+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000126776",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&condition=searchPblancNm&condition1=AND&keyword=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&pblancId=PBLN_000000000126776",
           "source_post_id": "PBLN_000000000126776",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -899,65 +658,6 @@
       "dedupe_key": "전북인공지능분야기술지도희망기업모집상시공고ai융합지능형농업생태계구축사업|전북테크노파크|"
     },
     {
-      "id": "5190fcd74bbcf67c6457",
-      "title": "[경북] 2026년 상인ㆍ소상공인 AI코칭 지원사업 참여자 모집 변경 공고",
-      "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000126739",
-      "organizer": "경상북도경제진흥원",
-      "summary": "기업마당 공개 지원사업 · 인력 · 검색어 AI. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
-      "primary_type": "support",
-      "field_tags": [
-        "AI"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 70,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai",
-          "공고 유형: support"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-09-23T21:05:55+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
-      "sources": [
-        {
-          "source_id": "bizinfo",
-          "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000126739",
-          "source_post_id": "PBLN_000000000126739",
-          "kind": "government",
-          "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": null,
-      "event_end": null,
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "",
-      "fee": "unknown",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "경북"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "경북2026년상인소상공인ai코칭지원사업참여자모집변경공고|경상북도경제진흥원|"
-    },
-    {
       "id": "6770a7ac4d967d5793d6",
       "title": "[전북] 2026년 3차 인공지능 전환 도입 컨설팅 지원사업 수시 모집 공고(AX실증산단 구축사업)",
       "source_name": "기업마당",
@@ -981,7 +681,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -990,7 +690,7 @@
           "source_post_id": "PBLN_000000000125775",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1040,7 +740,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1049,7 +749,7 @@
           "source_post_id": "PBLN_000000000117371",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1099,7 +799,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1108,7 +808,7 @@
           "source_post_id": "PBLN_000000000120620",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1158,7 +858,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1167,7 +867,7 @@
           "source_post_id": "PBLN_000000000128187",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1219,7 +919,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-11-19T09:18:33+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1228,7 +928,7 @@
           "source_post_id": "PBLN_000000000127988",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1280,7 +980,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1289,7 +989,7 @@
           "source_post_id": "PBLN_000000000125089",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1341,7 +1041,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1350,7 +1050,7 @@
           "source_post_id": "PBLN_000000000122428",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1398,7 +1098,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-08T14:40:59+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1407,7 +1107,7 @@
           "source_post_id": "PBLN_000000000121231",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1458,7 +1158,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-19T01:42:16+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1467,7 +1167,7 @@
           "source_post_id": "PBLN_000000000124975",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1514,7 +1214,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-07T03:44:26+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1523,7 +1223,7 @@
           "source_post_id": "PBLN_000000000124890",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1575,7 +1275,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1584,7 +1284,7 @@
           "source_post_id": "PBLN_000000000123513",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1636,7 +1336,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1645,7 +1345,7 @@
           "source_post_id": "PBLN_000000000121718",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1692,7 +1392,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1701,7 +1401,7 @@
           "source_post_id": "PBLN_000000000120894",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1751,7 +1451,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1760,7 +1460,7 @@
           "source_post_id": "PBLN_000000000118806",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1811,7 +1511,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1820,7 +1520,7 @@
           "source_post_id": "PBLN_000000000122609",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1868,7 +1568,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1877,7 +1577,7 @@
           "source_post_id": "PBLN_000000000121480",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1925,7 +1625,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1934,7 +1634,7 @@
           "source_post_id": "PBLN_000000000120083",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -1984,7 +1684,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -1993,7 +1693,7 @@
           "source_post_id": "PBLN_000000000120957",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2044,7 +1744,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2053,7 +1753,7 @@
           "source_post_id": "PBLN_000000000120871",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2103,7 +1803,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2112,7 +1812,7 @@
           "source_post_id": "PBLN_000000000122333",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2160,7 +1860,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-07T03:44:26+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2169,7 +1869,7 @@
           "source_post_id": "PBLN_000000000122104",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2219,7 +1919,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-30T07:42:07+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2228,7 +1928,7 @@
           "source_post_id": "PBLN_000000000127549",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2280,7 +1980,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-29T22:18:03+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2289,7 +1989,7 @@
           "source_post_id": "PBLN_000000000126686",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2339,7 +2039,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-09-30T21:59:01+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2348,7 +2048,7 @@
           "source_post_id": "PBLN_000000000121175",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2374,8 +2074,67 @@
       "dedupe_key": "2026년스타트업법률지원사업참여기업모집수정공고|창업진흥원|"
     },
     {
+      "id": "b9f15848ea6cc82265de",
+      "title": "[대구] 2026년 창업도시 조성 프로젝트 프로그램 참여기업 모집 연장 공고",
+      "source_name": "기업마당",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128566",
+      "organizer": "대구경북첨단의료산업진흥재단",
+      "summary": "기업마당 공개 지원사업 · 창업 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "education",
+      "field_tags": [
+        "창업"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 70,
+        "reasons": [
+          "제목 핵심 키워드: 창업",
+          "본문·분류 키워드: 창업",
+          "공고 유형: education"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-31T09:00:51+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "bizinfo",
+          "source_name": "기업마당",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128566",
+          "source_post_id": "PBLN_000000000128566",
+          "kind": "government",
+          "priority": 80,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "대구"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "대구2026년창업도시조성프로젝트프로그램참여기업모집연장공고|대구경북첨단의료산업진흥재단|"
+    },
+    {
       "id": "ba720871045cd78a1207",
-      "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+      "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합 공고",
       "source_name": "기업마당",
       "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128529",
       "organizer": "창업진흥원",
@@ -2396,7 +2155,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-12-28T07:09:54+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2405,7 +2164,7 @@
           "source_post_id": "PBLN_000000000128529",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2425,46 +2184,104 @@
       "domain": "it",
       "regions": [],
       "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
+      "last_changed_at": "2026-12-31T09:00:51+09:00",
+      "change_flags": [
+        "title"
+      ],
       "is_manual_reviewed": false,
       "dedupe_key": "2027년중앙부처및지방정부창업지원사업통합공고|창업진흥원|"
     },
     {
-      "id": "583226d031c9c27ba017",
-      "title": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 변경 공고",
+      "id": "1ff77da8105886db2152",
+      "title": "[대구] 로봇 국가R&D 기획지원단 R&D 과제 발굴 및 기획 지원 공고",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128208",
-      "organizer": "경기신용보증재단",
-      "summary": "기업마당 공개 지원사업 · 금융 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EB%A1%9C%EB%B4%87&condition=searchPblancNm&condition1=AND&keyword=%EB%A1%9C%EB%B4%87&pblancId=PBLN_000000000128613",
+      "organizer": "대구기계부품연구원",
+      "summary": "기업마당 공개 지원사업 · 기술 · 검색어 로봇. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "support",
       "field_tags": [
-        "창업"
+        "아이디어"
       ],
-      "audience_tags": [
-        "청년"
-      ],
+      "audience_tags": [],
       "status": "unknown",
       "relevance": {
-        "score": 70,
+        "score": 12,
         "reasons": [
-          "제목 핵심 키워드: 창업",
-          "본문·분류 키워드: 창업",
-          "공고 유형: support"
+          "공고 유형: support",
+          "분야 탭: 기획·아이디어 (아이디어)"
         ],
         "decision": "publish"
       },
-      "first_seen_at": "2026-12-01T17:30:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "first_seen_at": "2026-12-31T09:00:51+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128208",
-          "source_post_id": "PBLN_000000000128208",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EB%A1%9C%EB%B4%87&condition=searchPblancNm&condition1=AND&keyword=%EB%A1%9C%EB%B4%87&pblancId=PBLN_000000000128613",
+          "source_post_id": "PBLN_000000000128613",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "planning_ideas",
+      "regions": [
+        "대구"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "대구로봇국가rd기획지원단rd과제발굴및기획지원공고|대구기계부품연구원|"
+    },
+    {
+      "id": "5190fcd74bbcf67c6457",
+      "title": "[경북] 2026년 상인ㆍ소상공인 AI코칭 지원사업 참여자 모집 변경 공고",
+      "source_name": "기업마당",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000126739",
+      "organizer": "경상북도경제진흥원",
+      "summary": "기업마당 공개 지원사업 · 인력 · 검색어 AI. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "support",
+      "field_tags": [
+        "AI"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 70,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai",
+          "공고 유형: support"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-09-23T21:05:55+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "bizinfo",
+          "source_name": "기업마당",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000126739",
+          "source_post_id": "PBLN_000000000126739",
+          "kind": "government",
+          "priority": 80,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2483,13 +2300,13 @@
       "is_adjacent": false,
       "domain": "it",
       "regions": [
-        "경기"
+        "경북"
       ],
       "prize_manwon": null,
       "last_changed_at": null,
       "change_flags": [],
       "is_manual_reviewed": false,
-      "dedupe_key": "경기평택시청년창업특례보증및이차보전지원변경공고|경기신용보증재단|"
+      "dedupe_key": "경북2026년상인소상공인ai코칭지원사업참여자모집변경공고|경상북도경제진흥원|"
     },
     {
       "id": "f6a934611ed2067bc380",
@@ -2514,7 +2331,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2523,7 +2340,7 @@
           "source_post_id": "PBLN_000000000126552",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2571,7 +2388,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2580,7 +2397,7 @@
           "source_post_id": "PBLN_000000000126209",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2630,7 +2447,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2639,7 +2456,7 @@
           "source_post_id": "PBLN_000000000125928",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2691,7 +2508,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2700,7 +2517,7 @@
           "source_post_id": "PBLN_000000000125707",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2753,7 +2570,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2762,7 +2579,7 @@
           "source_post_id": "PBLN_000000000125618",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2812,7 +2629,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2821,7 +2638,7 @@
           "source_post_id": "PBLN_000000000125560",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2873,7 +2690,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2882,7 +2699,7 @@
           "source_post_id": "PBLN_000000000123596",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2937,7 +2754,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -2946,7 +2763,7 @@
           "source_post_id": "PBLN_000000000123108",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -2977,40 +2794,40 @@
       "dedupe_key": "서울인천경기강원2026년중소기업ai훈련확산센터참여기업모집공고|한국산업인력공단|"
     },
     {
-      "id": "aafb8a2ec44d49ab9d7e",
-      "title": "[울산] 2026년 중소기업 AI인프라 육성자금 지원계획 변경 공고",
+      "id": "583226d031c9c27ba017",
+      "title": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 변경 공고",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000121243",
-      "organizer": "울산경제일자리진흥원",
-      "summary": "기업마당 공개 지원사업 · 금융 · 검색어 AI. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128208",
+      "organizer": "경기신용보증재단",
+      "summary": "기업마당 공개 지원사업 · 금융 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "support",
       "field_tags": [
-        "AI"
+        "창업"
       ],
       "audience_tags": [
-        "창업자·기업"
+        "청년"
       ],
       "status": "unknown",
       "relevance": {
         "score": 70,
         "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai",
+          "제목 핵심 키워드: 창업",
+          "본문·분류 키워드: 창업",
           "공고 유형: support"
         ],
         "decision": "publish"
       },
-      "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "first_seen_at": "2026-12-01T17:30:02+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000121243",
-          "source_post_id": "PBLN_000000000121243",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000128208",
+          "source_post_id": "PBLN_000000000128208",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3029,13 +2846,13 @@
       "is_adjacent": false,
       "domain": "it",
       "regions": [
-        "울산"
+        "경기"
       ],
       "prize_manwon": null,
       "last_changed_at": null,
       "change_flags": [],
       "is_manual_reviewed": false,
-      "dedupe_key": "울산2026년중소기업ai인프라육성자금지원계획변경공고|울산경제일자리진흥원|"
+      "dedupe_key": "경기평택시청년창업특례보증및이차보전지원변경공고|경기신용보증재단|"
     },
     {
       "id": "c4dacf81235d9aa486fb",
@@ -3060,7 +2877,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-29T07:31:12+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3069,7 +2886,7 @@
           "source_post_id": "PBLN_000000000127502",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3121,7 +2938,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-27T07:37:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3130,7 +2947,7 @@
           "source_post_id": "PBLN_000000000127466",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3178,7 +2995,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3187,7 +3004,7 @@
           "source_post_id": "PBLN_000000000127238",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3239,7 +3056,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3248,7 +3065,7 @@
           "source_post_id": "PBLN_000000000126774",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3300,7 +3117,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3309,7 +3126,7 @@
           "source_post_id": "PBLN_000000000126349",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3361,7 +3178,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3370,7 +3187,7 @@
           "source_post_id": "PBLN_000000000126048",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3422,7 +3239,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3431,7 +3248,7 @@
           "source_post_id": "PBLN_000000000125847",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3481,7 +3298,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3490,7 +3307,7 @@
           "source_post_id": "PBLN_000000000125770",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3540,7 +3357,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3549,7 +3366,7 @@
           "source_post_id": "PBLN_000000000125634",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3599,7 +3416,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3608,7 +3425,7 @@
           "source_post_id": "PBLN_000000000124471",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3636,10 +3453,71 @@
       "dedupe_key": "경기2026년생애최초경영안정화교육지원모집공고경기도중장년최초창업지원|경기도시장상권진흥원|"
     },
     {
+      "id": "aafb8a2ec44d49ab9d7e",
+      "title": "[울산] 2026년 중소기업 AI인프라 육성자금 지원계획 변경 공고",
+      "source_name": "기업마당",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000121243",
+      "organizer": "울산경제일자리진흥원",
+      "summary": "기업마당 공개 지원사업 · 금융 · 검색어 AI. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
+      "primary_type": "support",
+      "field_tags": [
+        "AI"
+      ],
+      "audience_tags": [
+        "창업자·기업"
+      ],
+      "status": "unknown",
+      "relevance": {
+        "score": 70,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai",
+          "공고 유형: support"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-10-16T06:19:02+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "bizinfo",
+          "source_name": "기업마당",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=AI&condition=searchPblancNm&condition1=AND&keyword=AI&pblancId=PBLN_000000000121243",
+          "source_post_id": "PBLN_000000000121243",
+          "kind": "government",
+          "priority": 80,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": null,
+      "event_end": null,
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "",
+      "fee": "unknown",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "울산"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "울산2026년중소기업ai인프라육성자금지원계획변경공고|울산경제일자리진흥원|"
+    },
+    {
       "id": "9b3b5065c94624ac0829",
       "title": "[제주] 2026년 해양수산 창업투자 지원센터사업 수혜기업 모집 재공고",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000123091",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000123091",
       "organizer": "제주테크노파크",
       "summary": "기업마당 공개 지원사업 · 창업 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "support",
@@ -3658,16 +3536,16 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000123091",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000123091",
           "source_post_id": "PBLN_000000000123091",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3698,7 +3576,7 @@
       "id": "cea34d61aa6d6efa2932",
       "title": "[대구ㆍ경북] 경제자유구역기술 창업기업 맞춤형 멘토링 지원 공고",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000122332",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000122332",
       "organizer": "대구경북과학기술원",
       "summary": "기업마당 공개 지원사업 · 경영 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "education",
@@ -3717,16 +3595,16 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000122332",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000122332",
           "source_post_id": "PBLN_000000000122332",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3777,7 +3655,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3786,7 +3664,7 @@
           "source_post_id": "PBLN_000000000122229",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3836,7 +3714,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3845,7 +3723,7 @@
           "source_post_id": "PBLN_000000000121832",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3895,7 +3773,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3904,7 +3782,7 @@
           "source_post_id": "PBLN_000000000120946",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -3952,7 +3830,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -3961,7 +3839,7 @@
           "source_post_id": "PBLN_000000000120509",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4011,7 +3889,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4020,7 +3898,7 @@
           "source_post_id": "PBLN_000000000120418",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4072,7 +3950,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4081,7 +3959,7 @@
           "source_post_id": "PBLN_000000000120234",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4131,7 +4009,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4140,7 +4018,7 @@
           "source_post_id": "PBLN_000000000119999",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4188,7 +4066,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4197,7 +4075,7 @@
           "source_post_id": "PBLN_000000000119754",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4247,7 +4125,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4256,7 +4134,7 @@
           "source_post_id": "PBLN_000000000119373",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4306,7 +4184,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4315,7 +4193,7 @@
           "source_post_id": "PBLN_000000000119170",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4363,7 +4241,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4372,7 +4250,7 @@
           "source_post_id": "PBLN_000000000119051",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4420,7 +4298,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4429,7 +4307,7 @@
           "source_post_id": "PBLN_000000000118917",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4460,7 +4338,7 @@
       "id": "bf6428a7bb118bf06b47",
       "title": "[인천] 2026년 청년 창업가 육성 및 지원을 위한 청년창업 특례보증 지원사업 공고",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118879",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=4&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118879",
       "organizer": "인천신용보증재단",
       "summary": "기업마당 공개 지원사업 · 금융 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "support",
@@ -4481,16 +4359,16 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118879",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=4&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118879",
           "source_post_id": "PBLN_000000000118879",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4521,7 +4399,7 @@
       "id": "46679a1d0cd4f4239a84",
       "title": "[경남] 2026년 창업기업 신규고용인력 보조금 지원계획 공고",
       "source_name": "기업마당",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118445",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=4&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118445",
       "organizer": "직접수행",
       "summary": "기업마당 공개 지원사업 · 인력 · 검색어 창업. 참가 조건, 세부 일정, 제출 항목과 신청 방법은 주최기관의 최신 원문 공고에서 반드시 확인하세요.",
       "primary_type": "support",
@@ -4540,16 +4418,16 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
           "source_name": "기업마당",
-          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118445",
+          "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=6&rows=15&cpage=4&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=%EC%B0%BD%EC%97%85&condition=searchPblancNm&condition1=AND&keyword=%EC%B0%BD%EC%97%85&pblancId=PBLN_000000000118445",
           "source_post_id": "PBLN_000000000118445",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4599,7 +4477,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4608,7 +4486,7 @@
           "source_post_id": "PBLN_000000000118350",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4656,7 +4534,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4665,7 +4543,7 @@
           "source_post_id": "PBLN_000000000118122",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4715,7 +4593,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4724,7 +4602,7 @@
           "source_post_id": "PBLN_000000000117984",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4772,7 +4650,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4781,7 +4659,7 @@
           "source_post_id": "PBLN_000000000117603",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4833,7 +4711,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4842,7 +4720,7 @@
           "source_post_id": "PBLN_000000000117583",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4892,7 +4770,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4901,7 +4779,7 @@
           "source_post_id": "PBLN_000000000117277",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -4951,7 +4829,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -4960,7 +4838,7 @@
           "source_post_id": "PBLN_000000000117162",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -5010,7 +4888,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -5019,7 +4897,7 @@
           "source_post_id": "PBLN_000000000116904",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -5067,7 +4945,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -5076,7 +4954,7 @@
           "source_post_id": "EVEN_000000000068756",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -5126,7 +5004,7 @@
         "decision": "publish"
       },
       "first_seen_at": "2026-10-16T06:19:02+09:00",
-      "last_seen_at": "2026-12-28T07:09:54+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
       "sources": [
         {
           "source_id": "bizinfo",
@@ -5135,7 +5013,7 @@
           "source_post_id": "EVEN_000000000068707",
           "kind": "government",
           "priority": 80,
-          "fetched_at": "2026-12-28T07:09:54+09:00"
+          "fetched_at": "2026-12-31T09:00:51+09:00"
         }
       ],
       "application_url": null,
@@ -5161,6 +5039,247 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "대전2026년재도전창업자아카데미참가자모집|대전창조경제혁신센터|"
+    },
+    {
+      "id": "0227f20627019a28a595",
+      "title": "2027 AI Career Up Day (TFM 4번째 Tech 밋업)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://2026-friend-mixer-conference.vercel.app/",
+      "organizer": "TFM",
+      "summary": "- 분류: 오프라인(경기 성남), 무료, 세미나, AI - 주최: TFM - 일시: 01. 16(토) 13:00 ~ 01. 16(토) 17:00",
+      "primary_type": "event",
+      "field_tags": [
+        "AI"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai",
+          "공고 유형: event",
+          "IT·게임 전문 출처"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-29T10:47:57+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://2026-friend-mixer-conference.vercel.app/",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-16",
+      "event_end": "2027-01-16",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "경기"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "2027aicareerupdaytfm4번째tech밋업|tfm|"
+    },
+    {
+      "id": "f2f46c7f1e061462e14e",
+      "title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+      "organizer": "인디부",
+      "summary": "- 분류: 오프라인(부산), 무료, 대회, 기술일반 - 주최: 인디부 - 일시: 01. 29(금) 15:00 ~ 01. 31(일) 12:00",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "게임"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임",
+          "공고 유형: hackathon",
+          "IT·게임 전문 출처",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-29T10:47:57+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "부산"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ggj27busanindiebu글로벌게임잼2027부산|인디부|"
+    },
+    {
+      "id": "9d41498856eab26f675e",
+      "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+      "organizer": "유타대학교 아시아캠퍼스",
+      "summary": "- 분류: 오프라인(인천), 무료, 대회, 기술일반 - 주최: 유타대학교 아시아캠퍼스 - 일시: 01. 29(금) ~ 01. 31(일) 18:00",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "게임"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임",
+          "공고 유형: hackathon",
+          "IT·게임 전문 출처",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-29T10:47:57+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "인천"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ggj27incheonutahasiacampus글로벌게임잼2027인천|유타대학교아시아캠퍼스|"
+    },
+    {
+      "id": "b1f73a75b809d796c7c5",
+      "title": "GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://hackon.kr/e/a197e855",
+      "organizer": "HACK:ON",
+      "summary": "- 분류: 온라인, 무료, 대회, 기술일반 - 주최: HACK:ON - 일시: 01. 29(금) 19:00 ~ 01. 31(일)",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "게임"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임",
+          "공고 유형: hackathon",
+          "IT·게임 전문 출처",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-19T06:54:04+09:00",
+      "last_seen_at": "2026-12-31T09:00:51+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://hackon.kr/e/a197e855",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2026-12-31T09:00:51+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "online",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ggj27hackononline글로벌게임잼2027온라인|hackon|"
     }
   ]
 }
