@@ -1,7 +1,248 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:00:51+09:00",
+  "generated_at": "2027-01-01T08:29:59+09:00",
   "items": [
+    {
+      "id": "0227f20627019a28a595",
+      "title": "2027 AI Career Up Day (TFM 4번째 Tech 밋업)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://2026-friend-mixer-conference.vercel.app/",
+      "organizer": "TFM",
+      "summary": "- 분류: 오프라인(경기 성남), 무료, 세미나, AI - 주최: TFM - 일시: 01. 16(토) 13:00 ~ 01. 16(토) 17:00",
+      "primary_type": "event",
+      "field_tags": [
+        "AI"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: ai",
+          "본문·분류 키워드: ai",
+          "공고 유형: event",
+          "IT·게임 전문 출처"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-29T10:47:57+09:00",
+      "last_seen_at": "2027-01-01T08:29:59+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://2026-friend-mixer-conference.vercel.app/",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2027-01-01T08:29:59+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-16",
+      "event_end": "2027-01-16",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "경기"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "2027aicareerupdaytfm4번째tech밋업|tfm|"
+    },
+    {
+      "id": "f2f46c7f1e061462e14e",
+      "title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+      "organizer": "인디부",
+      "summary": "- 분류: 오프라인(부산), 무료, 대회, 기술일반 - 주최: 인디부 - 일시: 01. 29(금) 15:00 ~ 01. 31(일) 12:00",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "게임"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임",
+          "공고 유형: hackathon",
+          "IT·게임 전문 출처",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-29T10:47:57+09:00",
+      "last_seen_at": "2027-01-01T08:29:59+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2027-01-01T08:29:59+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "부산"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ggj27busanindiebu글로벌게임잼2027부산|인디부|"
+    },
+    {
+      "id": "9d41498856eab26f675e",
+      "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+      "organizer": "유타대학교 아시아캠퍼스",
+      "summary": "- 분류: 오프라인(인천), 무료, 대회, 기술일반 - 주최: 유타대학교 아시아캠퍼스 - 일시: 01. 29(금) ~ 01. 31(일) 18:00",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "게임"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임",
+          "공고 유형: hackathon",
+          "IT·게임 전문 출처",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-29T10:47:57+09:00",
+      "last_seen_at": "2027-01-01T08:29:59+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2027-01-01T08:29:59+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "offline",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [
+        "인천"
+      ],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ggj27incheonutahasiacampus글로벌게임잼2027인천|유타대학교아시아캠퍼스|"
+    },
+    {
+      "id": "b1f73a75b809d796c7c5",
+      "title": "GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)",
+      "source_name": "Dev-Event GitHub",
+      "source_url": "https://hackon.kr/e/a197e855",
+      "organizer": "HACK:ON",
+      "summary": "- 분류: 온라인, 무료, 대회, 기술일반 - 주최: HACK:ON - 일시: 01. 29(금) 19:00 ~ 01. 31(일)",
+      "primary_type": "hackathon",
+      "field_tags": [
+        "게임"
+      ],
+      "audience_tags": [],
+      "status": "unknown",
+      "relevance": {
+        "score": 100,
+        "reasons": [
+          "제목 핵심 키워드: 게임",
+          "본문·분류 키워드: 게임",
+          "공고 유형: hackathon",
+          "IT·게임 전문 출처",
+          "게임·디지털 콘텐츠 형태로 참가 가능"
+        ],
+        "decision": "publish"
+      },
+      "first_seen_at": "2026-12-19T06:54:04+09:00",
+      "last_seen_at": "2027-01-01T08:29:59+09:00",
+      "sources": [
+        {
+          "source_id": "dev_event",
+          "source_name": "Dev-Event GitHub",
+          "source_url": "https://hackon.kr/e/a197e855",
+          "source_post_id": null,
+          "kind": "specialist",
+          "priority": 60,
+          "fetched_at": "2027-01-01T08:29:59+09:00"
+        }
+      ],
+      "application_url": null,
+      "document_url": null,
+      "recruit_start": null,
+      "recruit_end": null,
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "date_kind": "unknown",
+      "d_day": null,
+      "eligibility": "",
+      "benefits": "",
+      "location": "",
+      "mode": "online",
+      "fee": "free",
+      "is_adjacent": false,
+      "domain": "it",
+      "regions": [],
+      "prize_manwon": null,
+      "last_changed_at": null,
+      "change_flags": [],
+      "is_manual_reviewed": false,
+      "dedupe_key": "ggj27hackononline글로벌게임잼2027온라인|hackon|"
+    },
     {
       "id": "679238eaf29512dd0573",
       "title": "[부산] 2026년 게임ㆍ콘텐츠 기업을 위한 무료 법률 자문 오피스아워 상시 모집 공고",
@@ -5039,247 +5280,6 @@
       "change_flags": [],
       "is_manual_reviewed": false,
       "dedupe_key": "대전2026년재도전창업자아카데미참가자모집|대전창조경제혁신센터|"
-    },
-    {
-      "id": "0227f20627019a28a595",
-      "title": "2027 AI Career Up Day (TFM 4번째 Tech 밋업)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://2026-friend-mixer-conference.vercel.app/",
-      "organizer": "TFM",
-      "summary": "- 분류: 오프라인(경기 성남), 무료, 세미나, AI - 주최: TFM - 일시: 01. 16(토) 13:00 ~ 01. 16(토) 17:00",
-      "primary_type": "event",
-      "field_tags": [
-        "AI"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: ai",
-          "본문·분류 키워드: ai",
-          "공고 유형: event",
-          "IT·게임 전문 출처"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-29T10:47:57+09:00",
-      "last_seen_at": "2026-12-31T09:00:51+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://2026-friend-mixer-conference.vercel.app/",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-31T09:00:51+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-16",
-      "event_end": "2027-01-16",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "경기"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "2027aicareerupdaytfm4번째tech밋업|tfm|"
-    },
-    {
-      "id": "f2f46c7f1e061462e14e",
-      "title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
-      "organizer": "인디부",
-      "summary": "- 분류: 오프라인(부산), 무료, 대회, 기술일반 - 주최: 인디부 - 일시: 01. 29(금) 15:00 ~ 01. 31(일) 12:00",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "게임"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임",
-          "공고 유형: hackathon",
-          "IT·게임 전문 출처",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-29T10:47:57+09:00",
-      "last_seen_at": "2026-12-31T09:00:51+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-31T09:00:51+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-31",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "부산"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ggj27busanindiebu글로벌게임잼2027부산|인디부|"
-    },
-    {
-      "id": "9d41498856eab26f675e",
-      "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
-      "organizer": "유타대학교 아시아캠퍼스",
-      "summary": "- 분류: 오프라인(인천), 무료, 대회, 기술일반 - 주최: 유타대학교 아시아캠퍼스 - 일시: 01. 29(금) ~ 01. 31(일) 18:00",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "게임"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임",
-          "공고 유형: hackathon",
-          "IT·게임 전문 출처",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-29T10:47:57+09:00",
-      "last_seen_at": "2026-12-31T09:00:51+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-31T09:00:51+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-31",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "offline",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [
-        "인천"
-      ],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ggj27incheonutahasiacampus글로벌게임잼2027인천|유타대학교아시아캠퍼스|"
-    },
-    {
-      "id": "b1f73a75b809d796c7c5",
-      "title": "GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)",
-      "source_name": "Dev-Event GitHub",
-      "source_url": "https://hackon.kr/e/a197e855",
-      "organizer": "HACK:ON",
-      "summary": "- 분류: 온라인, 무료, 대회, 기술일반 - 주최: HACK:ON - 일시: 01. 29(금) 19:00 ~ 01. 31(일)",
-      "primary_type": "hackathon",
-      "field_tags": [
-        "게임"
-      ],
-      "audience_tags": [],
-      "status": "unknown",
-      "relevance": {
-        "score": 100,
-        "reasons": [
-          "제목 핵심 키워드: 게임",
-          "본문·분류 키워드: 게임",
-          "공고 유형: hackathon",
-          "IT·게임 전문 출처",
-          "게임·디지털 콘텐츠 형태로 참가 가능"
-        ],
-        "decision": "publish"
-      },
-      "first_seen_at": "2026-12-19T06:54:04+09:00",
-      "last_seen_at": "2026-12-31T09:00:51+09:00",
-      "sources": [
-        {
-          "source_id": "dev_event",
-          "source_name": "Dev-Event GitHub",
-          "source_url": "https://hackon.kr/e/a197e855",
-          "source_post_id": null,
-          "kind": "specialist",
-          "priority": 60,
-          "fetched_at": "2026-12-31T09:00:51+09:00"
-        }
-      ],
-      "application_url": null,
-      "document_url": null,
-      "recruit_start": null,
-      "recruit_end": null,
-      "event_start": "2027-01-29",
-      "event_end": "2027-01-31",
-      "date_kind": "unknown",
-      "d_day": null,
-      "eligibility": "",
-      "benefits": "",
-      "location": "",
-      "mode": "online",
-      "fee": "free",
-      "is_adjacent": false,
-      "domain": "it",
-      "regions": [],
-      "prize_manwon": null,
-      "last_changed_at": null,
-      "change_flags": [],
-      "is_manual_reviewed": false,
-      "dedupe_key": "ggj27hackononline글로벌게임잼2027온라인|hackon|"
     }
   ]
 }
